@@ -16,21 +16,21 @@ Plants want 12-16h of light every day: light should be on during the day, not at
 Watering
 ========
 
-![Photo of rooting powder][3]
-
 Water them when the compost is dry, they need water.
 
 
 Organic rooting powder
 ======================
 
-![Photo of hydroponics plant and solution][4]
+![Photo of rooting powder][3]
 
 This can be used to grow new plants collected from parts the wild. Read the instructions, and maybe get some more info on the web.
 
 
 Hydroponics
 ===========
+
+![Photo of hydroponics plant and solution][4]
 
 There are two solutions, A and B. Use 1 part of each to 200 parts of water.
 
