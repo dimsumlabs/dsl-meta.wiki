@@ -12,7 +12,7 @@ Water them when the compost is dry, they need water.
 Organic rooting powder
 ======================
 
-This can be used to grow new plants collected from parts the wild.
+This can be used to grow new plants collected from parts the wild. Read the instructions, and maybe get some more info on the web.
 
 
 Hydroponics
