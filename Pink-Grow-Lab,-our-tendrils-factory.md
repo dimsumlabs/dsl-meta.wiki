@@ -13,3 +13,9 @@ Organic rooting powder
 ======================
 
 This can be used to grow new plants collected from parts the wild.
+
+
+Hydroponics
+===========
+
+There are two solutions, A and B. Use 1 part of each to 200 parts of water.
