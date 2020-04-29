@@ -8,4 +8,4 @@ See also: [Forum thread in German created by Felix][3]
 
 [1]: images/Panasonic_VP-8130A.jpg
 [2]: https://www.scribd.com/document/45821187/Panasonic-VP-8132A-280MHz-AM-FM-Stereo-Synthesized-Signal-Generator
-[3]: https://www.mikrocontroller.net/topic/494831#6243158
+[3]: https://www.mikrocontroller.net/topic/494831
