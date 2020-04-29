@@ -10,4 +10,4 @@ Documentation:
 
 [1]: http://www.doe.carleton.ca/~nagui/labequip/datagen/8131A_Operating%20and%20Programming%20Manual.pdf
 [2]: http://www.doe.carleton.ca/~nagui/labequip/datagen/8131A_Service%20Manual.pdf
-[3]: Panasonic_VP-8130A.jpg
+[3]: images/Panasonic_VP-8130A.jpg
