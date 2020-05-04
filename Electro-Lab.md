@@ -20,10 +20,15 @@ Equipment
     
   * Pump (untested):
   
-    ![Pump][4]
+    ![Photo of pump][4]
+    
+  * Lead-acid batteries and charger:
+  
+    ![Photo of lead-acid batteries on top of charger][6]
 
 [1]: images/10kHz.jpg
 [2]: Panasonic-VP-8130A
 [3]: images/electro-lab.jpg
 [4]: images/pump.jpg
 [5]: images/bench-power-supplies.jpg
+[6]: images/lead-acid-batteries-and-charger.jpg
