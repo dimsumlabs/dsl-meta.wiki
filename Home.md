@@ -4,7 +4,7 @@ Add any documentation about projects and the space here.
 
   * [Electro Lab][2] (soldering and more)
   
-  * [Dosimetry][3]
+  * [Dosimetry][3] (nuclear lab?)
 
   * [Panasonic VP-8130A][3] (function generator)
 
