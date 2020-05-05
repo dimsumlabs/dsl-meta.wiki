@@ -12,6 +12,6 @@ Add any documentation about projects and the space here.
 
 [1]: Pink-Grow-Labii
 [2]: Electro-Lab
-[3]: Robotics-Lab
+[3]: Robot-Lab
 [4]: Dosimetry
 [5]: Panasonic-VP-8130A
