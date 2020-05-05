@@ -4,11 +4,14 @@ Add any documentation about projects and the space here.
 
   * [Electro Lab][2] (soldering and more)
   
-  * [Dosimetry][3] (nuclear lab?)
+  * [Robot Lab][3]
+  
+  * [Dosimetry][4] (nuclear lab)
 
-  * [Panasonic VP-8130A][3] (function generator)
+  * [Panasonic VP-8130A][5] (function generator)
 
 [1]: Pink-Grow-Labii
 [2]: Electro-Lab
-[3]: Dosimetry
-[4]: Panasonic-VP-8130A
+[3]: Robotics-Lab
+[4]: Dosimetry
+[5]: Panasonic-VP-8130A
