@@ -15,7 +15,7 @@ Equipment
     ![Photo of potential robot parts][4]
 
 [1]: images/Lego-Mindstorms.jpg
-[2]: Fischertechnik.jpg
-[3]: more-Fischertechnik.jpg
-[4]: robot-parts.jpg
+[2]: images/Fischertechnik.jpg
+[3]: images/more-Fischertechnik.jpg
+[4]: images/robot-parts.jpg
 [5]: https://en.wikipedia.org/wiki/Fischertechnik
