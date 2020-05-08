@@ -1,4 +1,5 @@
-![Nic’s drawing of the layout of the space][6]
+[![Floor plan][6]][6]
+[![Furniture][7]][7]
 
 Add any documentation about projects and the space here.
 
@@ -17,4 +18,5 @@ Add any documentation about projects and the space here.
 [3]: Robot-Lab
 [4]: Dosimetry
 [5]: Door
-[6]: images/layout.jpg
+[6]: images/floor-plan.svg
+[7]: images/furniture.svg
