@@ -12,7 +12,7 @@ Add any documentation about projects and the space here.
   
   * [Door][5]
 
-[1]: Pink-Grow-Labii
+[1]: Pink-Grow-Lab
 [2]: Electro-Lab
 [3]: Robot-Lab
 [4]: Dosimetry
