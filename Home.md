@@ -1,8 +1,8 @@
-[![Floor plan][6]][6]
-Floor plan
+[Floor plan][6]
+Floor plan ([SVG][6])
 
-[![Furniture][7]][7]
-Furniture
+[Furniture][7]
+Furniture ([SVG][7])
 
 Add any documentation about projects and the space here.
 
