@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="565.47858mm"
+   height="250.64676mm"
+   viewBox="0 0 565.47858 250.64676"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="DimSumLabs-furniture.svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.24748737"
+     inkscape:cx="1964.1688"
+     inkscape:cy="-28.848108"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     objecttolerance="20"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1864"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(201.48002,-49.400466)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="-80.665749"
+       y="275.33392"
+       id="text5088"><tspan
+         sodipodi:role="line"
+         id="tspan5086"
+         x="-80.665749"
+         y="275.33392"
+         style="stroke-width:0.26458332">1mm -&gt; 1cm</tspan></text>
+    <g
+       id="g5260"
+       transform="translate(0,-9.4201723e-6)">
+      <g
+         transform="translate(-160.8199,-39.55589)"
+         id="g5149">
+        <g
+           id="g5137">
+          <rect
+             y="108.79057"
+             x="-38.970741"
+             height="72.998085"
+             width="100.99808"
+             id="rect5128"
+             style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:1.00191867;stroke-miterlimit:4;stroke-dasharray:1.00191874, 3.00575622;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             y="89.122169"
+             x="-38.970741"
+             height="19.668392"
+             width="19.668392"
+             id="rect5130"
+             style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.33160812;stroke-miterlimit:4;stroke-dasharray:0.33160809, 0.99482428;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             y="108.79057"
+             x="62.027336"
+             height="12.672114"
+             width="36.672112"
+             id="rect5132"
+             style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.3278856;stroke-miterlimit:4;stroke-dasharray:0.3278856, 0.98365679;stroke-dashoffset:0;stroke-opacity:1" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="-0.93019134"
+           y="139.4057"
+           id="text5141"><tspan
+             sodipodi:role="line"
+             id="tspan5139"
+             x="-0.93019134"
+             y="139.4057"
+             style="stroke-width:0.26458332">Lasercutter</tspan></text>
+      </g>
+      <g
+         transform="translate(-79.37382,-53.816781)"
+         id="g5160">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.55465323;stroke-miterlimit:4;stroke-dasharray:0.55465325, 1.66395975;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5151"
+           width="77.445343"
+           height="46.445347"
+           x="108.3384"
+           y="103.49458" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="135.49072"
+           y="130.66275"
+           id="text5155"><tspan
+             sodipodi:role="line"
+             id="tspan5153"
+             x="135.49072"
+             y="130.66275"
+             style="stroke-width:0.26458332">Sofa</tspan></text>
+      </g>
+      <g
+         transform="translate(9.6216708,-53.096355)"
+         id="g5171">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:1.34093392;stroke-miterlimit:4;stroke-dasharray:1.34093398, 4.02280195;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5162"
+           width="193.65907"
+           height="81.659065"
+           x="160.04732"
+           y="103.1673" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="224.66435"
+           y="147.94232"
+           id="text5166"><tspan
+             sodipodi:role="line"
+             id="tspan5164"
+             x="224.66435"
+             y="147.94232"
+             style="stroke-width:0.26458332">Brown Table</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g5274"
+       transform="translate(0,-1.6057316)">
+      <g
+         transform="translate(-330.8033,-84.961081)"
+         id="g5182">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.78558755;stroke-miterlimit:4;stroke-dasharray:0.78558754, 2.35676263;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5173"
+           width="199.21442"
+           height="59.214413"
+           x="130.9045"
+           y="241.35008" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="199.86499"
+           y="274.90277"
+           id="text5177"><tspan
+             sodipodi:role="line"
+             id="tspan5175"
+             x="199.86499"
+             y="274.90277"
+             style="stroke-width:0.26458332">White Table</tspan></text>
+      </g>
+      <g
+         id="g5182-1"
+         transform="translate(30.850515,-84.961081)">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.78558755;stroke-miterlimit:4;stroke-dasharray:0.78558754, 2.35676263;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5173-5"
+           width="199.21442"
+           height="59.214413"
+           x="133.54077"
+           y="241.35008" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="199.86499"
+           y="274.90277"
+           id="text5177-9"><tspan
+             sodipodi:role="line"
+             id="tspan5175-4"
+             x="199.86499"
+             y="274.90277"
+             style="stroke-width:0.26458332">White Table</tspan></text>
+      </g>
+      <g
+         transform="translate(-327.09557,82.193419)"
+         id="g5229">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.68310475;stroke-miterlimit:4;stroke-dasharray:0.68310474, 2.04931423;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5220"
+           width="109.31689"
+           height="69.316895"
+           x="354.29059"
+           y="74.144341" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="373.48349"
+           y="112.74828"
+           id="text5224"><tspan
+             sodipodi:role="line"
+             id="tspan5222"
+             x="373.48349"
+             y="112.74828"
+             style="stroke-width:0.26458332">Table Monitor</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g5300"
+       transform="translate(-1.1884231,-76.791431)">
+      <g
+         id="g5182-6"
+         transform="translate(33.486791,71.881369)">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.78558755;stroke-miterlimit:4;stroke-dasharray:0.78558754, 2.35676263;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5173-1"
+           width="199.21442"
+           height="59.214413"
+           x="130.9045"
+           y="241.35008" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="199.86499"
+           y="274.90277"
+           id="text5177-0"><tspan
+             sodipodi:role="line"
+             id="tspan5175-6"
+             x="199.86499"
+             y="274.90277"
+             style="stroke-width:0.26458332">White Table</tspan></text>
+      </g>
+      <g
+         transform="translate(-763.78,213.20693)"
+         id="g5243">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.81910223;stroke-miterlimit:4;stroke-dasharray:0.81910224, 2.45730672;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5231"
+           width="86.180901"
+           height="56.180897"
+           x="563.89795"
+           y="100.04128" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="607.2287"
+           y="125.46265"
+           id="text5235"><tspan
+             sodipodi:role="line"
+             id="tspan5233"
+             x="607.2287"
+             y="125.46265"
+             style="text-align:center;text-anchor:middle;stroke-width:0.26458332">Arcade</tspan><tspan
+             sodipodi:role="line"
+             x="607.2287"
+             y="138.69182"
+             style="text-align:center;text-anchor:middle;stroke-width:0.26458332"
+             id="tspan5237">Table</tspan></text>
+      </g>
+      <g
+         transform="translate(76.12775,-9.6448496)"
+         id="g5285">
+        <rect
+           style="fill:#d40000;fill-opacity:0.18079098;stroke:#d40000;stroke-width:0.56002414;stroke-miterlimit:4;stroke-dasharray:0.56002417, 1.6800725;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect5276"
+           width="50.439976"
+           height="63.439976"
+           x="-47.744308"
+           y="322.76352" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="-39.040108"
+           y="357.40323"
+           id="text5280"><tspan
+             sodipodi:role="line"
+             id="tspan5278"
+             x="-39.040108"
+             y="357.40323"
+             style="stroke-width:0.26458332">Fridge</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
