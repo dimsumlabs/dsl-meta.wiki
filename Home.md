@@ -1,5 +1,8 @@
 [![Floor plan][6]][6]
+Floor plan
+
 [![Furniture][7]][7]
+Furniture
 
 Add any documentation about projects and the space here.
 
