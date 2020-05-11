@@ -4,7 +4,7 @@
 Instructions
 ============
 
- 1. Turn on the laser cooling. The little display shows the laser
+ 1. Turn on laser cooling. The little display shows the laser
     temperature.
     
     ![Photo of plug for laser cooling](images/laser-cooling.jpg)
@@ -26,6 +26,7 @@ Instructions
     Confusingly, this switch is labeled On/Off.
 
  4. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
+
     ![Icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
 
  5. In K40 Whisperer, load your design, and select the cutting speed.
