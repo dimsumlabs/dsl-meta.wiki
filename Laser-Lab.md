@@ -4,6 +4,9 @@
 Instructions
 ============
 
+*Do not use the machine without an introduction by someone who knows
+how to use it!*
+
  1. Turn on laser cooling. The little display shows the laser
     temperature.
     
