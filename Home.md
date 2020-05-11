@@ -12,6 +12,8 @@ Add any documentation about projects and the space here.
   
   * [Robot Lab][3]
   
+  * [Laser Lab][8]
+  
   * [Dosimetry][4] (nuclear lab)
   
   * [Door][5]
@@ -23,3 +25,4 @@ Add any documentation about projects and the space here.
 [5]: Door
 [6]: images/floor-plan.svg
 [7]: images/furniture.svg
+[8]: Laser-Lab
