@@ -36,8 +36,8 @@ Instructions
 
  6. Start cutting.
  
- 7. Once finished, only after turning off the laser cutter, turn off
-    the cooling.
+ 7. When shutting down, only after turning off the laser cutter, turn
+    off the cooling.
  
  
 In case something goes wrong
