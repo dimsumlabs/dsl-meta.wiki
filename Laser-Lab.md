@@ -49,7 +49,7 @@ how to use it!*
     Material samples with suggested settings may be found on the desk
     next to the laser cutter.
 
- 8. Start cutting.
+ 8. Double check that the laser temperature is OK, then start cutting.
  
  9. When shutting down, only after turning off the laser cutter, turn
     off the cooling.
