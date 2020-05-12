@@ -86,7 +86,7 @@ Connections
 Webcam
 ======
 
-To view the image of the web cam, open Cheese:
+To view the image of the webcam, open Cheese:
 
 ![Cheese icon](https://upload.wikimedia.org/wikipedia/commons/d/d0/Cheese_%28Gnome%29.svg)
 
