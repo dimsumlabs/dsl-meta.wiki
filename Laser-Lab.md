@@ -65,10 +65,9 @@ Maintenance
 In case something goes wrong
 ============================
 
-  * Open the lid. This will stop the laser from firing immediately, but will **NOT** stop the stepper motor. To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
-    
-  * Or, use the pause button in K40 Whisperer.
-
+  * Never open the lid while the laser is burning!  Even if something is seriously wrong, turn the power off before opening the lid.
+  * To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
+  * The job can be cancelled or paused in K40 Whisperer.
 
 Connections
 ===========
