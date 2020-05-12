@@ -66,11 +66,16 @@ In case something goes wrong
 Connections
 ===========
 
-  * Blue USB cable: for controlling the laser cutter, i.e. moving the
-    head, etc.
+  * *Blue USB cable* connects to the laser cutter controller.
   
-  * White USB cable: connects to a USB hub with various devices
-    connected (web cam?)
+  * *White USB cable* connects to a hub with:
+    
+      * power supply for OLED temperature display
+      
+      * web cam
+      
+      * Lihuiyu Studio Labs 2016.01.15 dongle for laser cutter
+        controller
 
 
 See also
