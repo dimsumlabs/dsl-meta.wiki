@@ -84,7 +84,7 @@ Webcam
 
 To view the image of the web cam, open Cheese:
 
-![Cheese icon](https://en.wikipedia.org/wiki/Cheese_(software)#/media/File:Cheese_(Gnome).svg)
+![Cheese icon](https://upload.wikimedia.org/wikipedia/commons/d/d0/Cheese_%28Gnome%29.svg)
 
 ![Webcam image](images/webcam-image.jpg)
 
