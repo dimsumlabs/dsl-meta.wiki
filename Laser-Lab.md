@@ -42,7 +42,8 @@ how to use it!*
 
  6. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
 
-    ![Icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
+    ![K40 Whisperer
+    icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
 
  7. In K40 Whisperer, load your design, and select the cutting speed.
     Adjust laser power via the top control panel on the laser cutter.
@@ -76,6 +77,16 @@ Connections
       
       * Lihuiyu Studio Labs 2016.01.15 dongle for laser cutter
         controller
+
+
+Webcam
+======
+
+To view the image of the web cam, open Cheese:
+
+![Cheese icon](https://en.wikipedia.org/wiki/Cheese_(software)#/media/File:Cheese_(Gnome).svg)
+
+![Webcam image](images/webcam-image.jpg)
 
 
 See also
