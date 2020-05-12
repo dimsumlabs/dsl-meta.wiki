@@ -4,14 +4,51 @@
 Instructions
 ============
 
-*Do not use the machine without an introduction by someone who knows
-how to use it!*
+**Do not use the machine without an introduction by someone who knows how to use it!**
 
- 1. With the laser cutter off, open the lid, and move the head towards
-    you. Then visually inspect the mirrors and lens to see if they’re
-    clean. If they are not shiny, ask someone to clean it, or
-    [carefully clean][4] them yourself. Use lens cleaning liquid and
-    paper. Do not rub particles into sensitive optics.
+1. Turn on laser cooling. The little display shows the laser temperature.
+    
+    ![Photo of plug for laser cooling](images/laser-cooling.jpg)
+    
+    *If the laser cooling is not on, then the laser tube will overheat and get destroyed!*
+
+1. Turn on the laser cutter via the top control panel. The Power percentage should **NOT** be over 60-70%.
+ 
+    ![Photo of top control panel](images/laser-top-panel.jpg)
+
+1. Make sure that the exhaust fan is on. It can be toggled using the red button on the right side of the front control panel.
+ 
+    ![Photo of front control panel](images/laser-front-panel.jpg)
+
+1. Place your material on the bed. To focus :
+   1. Place the laser head above one of the corner of your material
+   1. Press the TEST button once to make a small *burnt dot* on your material
+   1. With the UP and Down switch move the bed so the red LED is on top of the burnt dot
+   Confusingly, this switch is labeled On/Off.
+
+1. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
+
+    ![K40 Whisperer
+    icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
+
+1. On the machine
+   1. Adjust laser power via the top control panel
+1. In K40 Whisperer, 
+   1. Initialise the Laser cutter
+   1. Load your design
+   1. Select the cutting speed and number of cuts
+   1. Run the Cutting and Engraving job
+   
+Material samples with suggested settings may be found on the desk next to the laser cutter.
+
+1. Double check that the laser temperature is OK, then start cutting.
+ 
+1. When shutting down, only after turning off the laser cutter, turn off the cooling.
+ 
+
+Maintenance
+===========
+1. With the laser cutter off, open the lid, and move the head towards you. Then visually inspect the mirrors and lens to see if they’re clean. If they are not shiny, ask someone to clean it, or [carefully clean][4] them yourself. Use lens cleaning liquid and paper. Do not rub particles into sensitive optics.
     
     ![Photo of laser cutter head](images/laser-head.jpg)
     
@@ -19,47 +56,11 @@ how to use it!*
     absorb laser radiation and quickly deteriorate and eventually
     break.*
 
- 2. Turn on laser cooling. The little display shows the laser
-    temperature.
-    
-    ![Photo of plug for laser cooling](images/laser-cooling.jpg)
-    
-    *If the laser cooling is not on, then the laser tube will overheat
-    and get destroyed!*
 
- 3. Turn on the laser cutter via the top control panel.
- 
-    ![Photo of top control panel](images/laser-top-panel.jpg)
-
- 4. Make sure that the exhaust fan is on. It can be toggled using the
-    red button on the right side of the front control panel.
- 
-    ![Photo of front control panel](images/laser-front-panel.jpg)
-
- 5. Place your material on the bed. Focus by adjusting the height of
-    the bed via the toggle switch on the front control panel.
-    Confusingly, this switch is labeled On/Off.
-
- 6. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
-
-    ![K40 Whisperer
-    icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
-
- 7. In K40 Whisperer, load your design, and select the cutting speed.
-    Adjust laser power via the top control panel on the laser cutter.
-    Material samples with suggested settings may be found on the desk
-    next to the laser cutter.
-
- 8. Double check that the laser temperature is OK, then start cutting.
- 
- 9. When shutting down, only after turning off the laser cutter, turn
-    off the cooling.
- 
- 
 In case something goes wrong
 ============================
 
-  * Open the lid. This will stop the laser from firing immediately.
+  * Open the lid. This will stop the laser from firing immediately, but will **not** stop the stepper motor. To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
     
   * Or, use the pause button in K40 Whisperer.
 
