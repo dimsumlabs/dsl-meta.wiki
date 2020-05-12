@@ -1,8 +1,8 @@
 ![Photo of lab](images/laser-lab.jpg)
 
 
-Instructions
-============
+Instructions for starting the machine
+=====================================
 
 **Do not use the machine without an introduction by someone who knows how to use it!**
 
@@ -31,36 +31,39 @@ Instructions
     ![K40 Whisperer
     icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
 
+
+Instructions to start a cutting job
+===================================
+
 1. On the machine
    1. Adjust laser power via the top control panel
+   1. A good level of power for a 3mm MDF or Acrylic sheet is around 30% with 3 passes on the cut.
+   1. Each medium is different and will require different settings, you should do a test on the medium that you use prior running your job.
 1. In K40 Whisperer, 
    1. Initialise the Laser cutter
    1. Load your design
+   1. You can move the top left corner of your design around on the screen and it will move the laser head acordingly.
    1. Select the cutting speed and number of cuts
-   1. Run the Cutting and Engraving job
-   
-Material samples with suggested settings may be found on the desk next to the laser cutter.
+
+  Material samples with suggested settings may be found on the desk next to the laser cutter.
 
 1. Double check that the laser temperature is OK, then start cutting.
  
 1. When shutting down, only after turning off the laser cutter, turn off the cooling.
  
 
-Maintenance
 ===========
 1. With the laser cutter off, open the lid, and move the head towards you. Then visually inspect the mirrors and lens to see if they’re clean. If they are not shiny, ask someone to clean it, or [carefully clean][4] them yourself. Use lens cleaning liquid and paper. Do not rub particles into sensitive optics.
     
     ![Photo of laser cutter head](images/laser-head.jpg)
     
-    *Running the laser through dirty optics will make the optics
-    absorb laser radiation and quickly deteriorate and eventually
-    break.*
+1. **Running the laser through dirty optics will make the optics absorb laser radiation and quickly deteriorate and eventually break.**
 
 
 In case something goes wrong
 ============================
 
-  * Open the lid. This will stop the laser from firing immediately, but will **not** stop the stepper motor. To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
+  * Open the lid. This will stop the laser from firing immediately, but will **NOT** stop the stepper motor. To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
     
   * Or, use the pause button in K40 Whisperer.
 
