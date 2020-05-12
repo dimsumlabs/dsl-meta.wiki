@@ -24,6 +24,7 @@ Instructions for starting the machine
    1. Place the laser head above one of the corner of your material
    1. Press the TEST button once to make a small *burnt dot* on your material
    1. With the UP and Down switch move the bed so the red LED is on top of the burnt dot
+   
    Confusingly, this switch is labeled On/Off.
 
 1. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
@@ -52,6 +53,7 @@ Instructions to start a cutting job
 1. When shutting down, only after turning off the laser cutter, turn off the cooling.
  
 
+Maintenance
 ===========
 1. With the laser cutter off, open the lid, and move the head towards you. Then visually inspect the mirrors and lens to see if they’re clean. If they are not shiny, ask someone to clean it, or [carefully clean][4] them yourself. Use lens cleaning liquid and paper. Do not rub particles into sensitive optics.
     
