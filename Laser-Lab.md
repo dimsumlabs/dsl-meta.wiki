@@ -29,12 +29,12 @@ how to use it!*
 
  3. Turn on the laser cutter via the top control panel.
  
-    ![Photo of top control panel](images/laser-top-controls.jpg)
+    ![Photo of top control panel](images/laser-top-panel.jpg)
 
  4. Make sure that the exhaust fan is on. It can be toggled using the
     red button on the right side of the front control panel.
  
-    ![Photo of front control panel](images/laser-front-controls.jpg)
+    ![Photo of front control panel](images/laser-front-panel.jpg)
 
  5. Place your material on the bed. Focus by adjusting the height of
     the bed via the toggle switch on the front control panel.
@@ -74,9 +74,13 @@ Connections
       * power supply for OLED temperature display
       
       * web cam
+        
+        ![Photo of webcam](images/laser-webcam.jpg)
       
       * Lihuiyu Studio Labs 2016.01.15 dongle for laser cutter
         controller
+        
+        ![Photo of dongle](images/laser-dongle.jpg)
 
 
 Webcam
@@ -86,7 +90,7 @@ To view the image of the web cam, open Cheese:
 
 ![Cheese icon](https://upload.wikimedia.org/wikipedia/commons/d/d0/Cheese_%28Gnome%29.svg)
 
-![Webcam image](images/webcam-image.jpg)
+![Webcam image](images/laser-webcam-image.jpg)
 
 
 See also
