@@ -70,7 +70,7 @@ Connections
     head, etc.
   
   * White USB cable: connects to a USB hub with various devices
-    connected (unclear)
+    connected (web cam?)
 
 
 See also
