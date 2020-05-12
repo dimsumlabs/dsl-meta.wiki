@@ -81,8 +81,12 @@ See also
   * [GitHub repo about the lasercutter][2]
   
   * [Documentation of K40 Whisperer][3]
+  
+  * [K40laser.se][5] (documentation for the little brother of our
+    machine)
 
 [1]: https://www.dimsumlabs.com/lasercutter
 [2]: https://github.com/dimsumlabs/lasercutter
 [3]: https://www.scorchworks.com/K40whisperer/k40whisperer.html
 [4]: https://www.youtube.com/watch?v=i7eQgENN27Y
+[5]: https://k40laser.se/
