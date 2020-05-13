@@ -39,12 +39,16 @@ simple test prior to running your full job.*
  1. Place your material on the bed, and adjust the focus:
 
      1. Position the laser head over your material.
-   
+     
      2. Close the lid, and press the *test* button once to create a
         small burnt dot on your material.
+        
+        ![Photo of laser out of focus](images/laser-out-of-focus.jpg)
    
      3. With the *up* and *down* switch move the bed so the red LED is
         on top of the burnt dot.
+        
+        ![Photo of laser in focus](images/laser-in-focus.jpg)
 
  2. On the machine adjust laser power via the top control panel. The
     Power should *not* be over 60–70% due to limitations of these K40
