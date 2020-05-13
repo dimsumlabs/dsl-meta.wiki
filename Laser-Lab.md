@@ -57,7 +57,7 @@ simple test prior to running your full job.*
 
  3. In K40 Whisperer:
  
-     1. Initialize the Laser cutter.
+     1. Initialize the laser cutter.
 
      2. Load your design.
 
