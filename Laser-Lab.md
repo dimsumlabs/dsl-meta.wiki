@@ -82,7 +82,7 @@ the cooling.
 In case something goes wrong
 ============================
 
-  * To quickly stop the laser cutter, press the off button.
+  * To quickly stop the laser cutter, toggle off the *control switch*.
 
   * Never open the lid while the laser is running! Even if something
     is seriously wrong, turn the power off before opening the lid.
