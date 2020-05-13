@@ -45,8 +45,8 @@ simple test prior to running your full job.*
         
         ![Photo of laser out of focus](images/laser-out-of-focus.jpg)
    
-     3. With the *up* and *down* switch move the bed so the red LED is
-        on top of the burnt dot.
+     3. With the *up* and *down* switch move the bed so the red laser
+        dot is on top of the burnt dot.
         
         ![Photo of laser in focus](images/laser-in-focus.jpg)
 
