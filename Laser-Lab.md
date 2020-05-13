@@ -40,8 +40,8 @@ simple test prior to running your full job.*
 
      1. Position the laser head over your material.
    
-     2. Press the *test* button once to create a small burnt dot on
-        your material.
+     2. Close the lid, and press the *test* button once to create a
+        small burnt dot on your material.
    
      3. With the *up* and *down* switch move the bed so the red LED is
         on top of the burnt dot.
@@ -79,6 +79,19 @@ When shutting down, only after turning off the laser cutter, turn off
 the cooling.
 
 
+In case something goes wrong
+============================
+
+  * To quickly stop the laser cutter, press the off button.
+
+  * Never open the lid while the laser is running! Even if something
+    is seriously wrong, turn the power off before opening the lid.
+
+    Reason: This is hacked machine, and the interlock may be broken.
+
+  * The job may be cancelled or paused in K40 Whisperer.
+
+
 Maintenance of optics
 =====================
 
@@ -94,21 +107,8 @@ rub particles into sensitive optics.
 ![Photo of laser cutter head](images/laser-head.jpg)
 
 
-In case something goes wrong
-============================
-
-  * To quickly stop the laser cutter, press the off button.
-
-  * Never open the lid while the laser is running! Even if something
-    is seriously wrong, turn the power off before opening the lid.
-
-    Reason: This is hacked machine, and the interlock may be broken.
-
-  * The job may be cancelled or paused in K40 Whisperer.
-
-
-Connections
-===========
+USB connections
+===============
 
   * *Blue USB cable* connects to the laser cutter controller.
   
