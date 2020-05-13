@@ -1,73 +1,111 @@
 ![Photo of lab](images/laser-lab.jpg)
 
 
-Instructions for starting the machine
-=====================================
+Startup
+=======
 
-**Do not use the machine without an introduction by someone who knows how to use it!**
+**Do not use the machine without an introduction by someone who knows
+how to use it!**
 
-1. Turn on laser cooling. The little display shows the laser temperature.
+ 1. Turn on laser cooling. The little display shows the laser
+    temperature.
     
     ![Photo of plug for laser cooling](images/laser-cooling.jpg)
     
-    *If the laser cooling is not on, then the laser tube will overheat and get destroyed!*
+    *If the laser cooling is not on, then the laser tube will overheat
+    and get destroyed!*
 
-1. Turn on the laser cutter via the top control panel. The Power percentage should **NOT** be over 60-70%.
+ 2. Turn on the laser cutter via the top control panel.
  
     ![Photo of top control panel](images/laser-top-panel.jpg)
 
-1. Make sure that the exhaust fan is on. It can be toggled using the red button on the right side of the front control panel.
+ 3. Make sure that the exhaust fan is on. It can be toggled using the
+    red button on the right side of the front control panel.
  
     ![Photo of front control panel](images/laser-front-panel.jpg)
 
-1. Place your material on the bed. To focus :
-   1. Place the laser head above one of the corner of your material
-   1. Press the TEST button once to make a small *burnt dot* on your material
-   1. With the UP and Down switch move the bed so the red LED is on top of the burnt dot
-   
-   Confusingly, this switch is labeled On/Off.
-
-1. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
+ 4. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
 
     ![K40 Whisperer
     icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
 
 
-Instructions to start a cutting job
-===================================
+Lasering
+========
 
-1. On the machine
-   1. Adjust laser power via the top control panel
-   1. A good level of power for a 3mm MDF or Acrylic sheet is around 30% with 3 passes on the cut.
-   1. Each medium is different and will require different settings, you should do a test on the medium that you use prior running your job.
-1. In K40 Whisperer, 
-   1. Initialise the Laser cutter
-   1. Load your design
-   1. You can move the top left corner of your design around on the screen and it will move the laser head acordingly.
-   1. Select the cutting speed and number of cuts
+*Each medium is different and will require different settings. Laser a
+simple test prior to running your full job.*
 
-  Material samples with suggested settings may be found on the desk next to the laser cutter.
+ 1. Place your material on the bed, and adjust the focus:
 
-1. Double check that the laser temperature is OK, then start cutting.
+     1. Position the laser head over your material.
+   
+     2. Press the *test* button once to create a small burnt dot on
+        your material.
+   
+     3. With the *up* and *down* switch move the bed so the red LED is
+        on top of the burnt dot.
+
+ 2. On the machine adjust laser power via the top control panel. The
+    Power should *not* be over 60–70% due to limitations of these K40
+    type laser cutters. Read about the ([top 2 reasons why your laser
+    tube dies][2]).
+
+ 3. In K40 Whisperer:
  
-1. When shutting down, only after turning off the laser cutter, turn off the cooling.
- 
+     1. Initialize the Laser cutter.
 
-Maintenance
-===========
-1. With the laser cutter off, open the lid, and move the head towards you. Then visually inspect the mirrors and lens to see if they’re clean. If they are not shiny, ask someone to clean it, or [carefully clean][4] them yourself. Use lens cleaning liquid and paper. Do not rub particles into sensitive optics.
+     2. Load your design.
+
+     3. You can move the top left corner of your design around on the
+        screen and it will move the laser head accordingly.
+
+     4. Select the cutting speed and number of cuts
+
+    Example material settings:
+
+      * See envelope on the desk next to the laser cutter.
+
+      * [Hamish’s tests][7]
+
+ 4. Double check on the small OLED display that the laser temperature
+    is OK, then start cutting.
+
+
+Shutdown
+========
+
+When shutting down, only after turning off the laser cutter, turn off
+the cooling.
+
+
+Maintenance of optics
+=====================
+
+**Running the laser through dirty optics will make the optics absorb
+laser radiation and quickly deteriorate and eventually break.**
+
+With the laser cutter off, open the lid, and move the head towards
+you. Then visually inspect the mirrors and lens to see if they’re
+clean. If they are not shiny, ask someone to clean it, or [carefully
+clean][4] them yourself. Use lens cleaning liquid and paper. Do not
+rub particles into sensitive optics.
     
-    ![Photo of laser cutter head](images/laser-head.jpg)
-    
-1. **Running the laser through dirty optics will make the optics absorb laser radiation and quickly deteriorate and eventually break.**
+![Photo of laser cutter head](images/laser-head.jpg)
 
 
 In case something goes wrong
 ============================
 
-  * Never open the lid while the laser is burning!  Even if something is seriously wrong, turn the power off before opening the lid.
-  * To fully stop the laser cutter, you will need to use the main On/Off switch on the main panel.
-  * The job can be cancelled or paused in K40 Whisperer.
+  * To quickly stop the laser cutter, press the off button.
+
+  * Never open the lid while the laser is running! Even if something
+    is seriously wrong, turn the power off before opening the lid.
+
+    Reason: This is hacked machine, and the interlock may be broken.
+
+  * The job may be cancelled or paused in K40 Whisperer.
+
 
 Connections
 ===========
@@ -115,3 +153,5 @@ See also
 [3]: https://www.scorchworks.com/K40whisperer/k40whisperer.html
 [4]: https://www.youtube.com/watch?v=i7eQgENN27Y
 [5]: https://k40laser.se/
+[6]: https://k40laser.se/watercooling/top-2-reasons-why-your-laser-tube-dies/
+[7]: https://github.com/dimsumlabs/lasercutter/blob/master/tests/README.md
