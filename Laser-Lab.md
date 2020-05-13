@@ -111,6 +111,16 @@ rub particles into sensitive optics.
 ![Photo of laser cutter head](images/laser-head.jpg)
 
 
+Webcam
+======
+
+To view the image of the webcam, open Cheese:
+
+![Cheese icon](https://upload.wikimedia.org/wikipedia/commons/d/d0/Cheese_%28Gnome%29.svg)
+
+![Webcam image](images/laser-webcam-image.jpg)
+
+
 USB connections
 ===============
 
@@ -128,16 +138,25 @@ USB connections
         controller
         
         ![Photo of dongle](images/laser-dongle.jpg)
+        
+        The dongle is required for CorelLaser, the original software
+        provided with the lasercutter.
 
 
-Webcam
-======
+Software
+========
 
-To view the image of the webcam, open Cheese:
-
-![Cheese icon](https://upload.wikimedia.org/wikipedia/commons/d/d0/Cheese_%28Gnome%29.svg)
-
-![Webcam image](images/laser-webcam-image.jpg)
+  * [K40 Whisperer][8]: Our system is running a fork of the
+    k40_whisperer with some minor changes (most importantly, our fork
+    is maintained in a git repository, whereas the original author
+    doesnt seem to want that):
+    
+    [DSL fork of K40 Whisperer][9]
+    
+  * CorelLaser: There is a virtualbox VM present on the PC with this
+    software installed, but it is not recommended for new projects.
+    The software requires the Lihuiyu Studio Labs 2016.01.15 dongle
+    connected by USB.
 
 
 See also
@@ -159,3 +178,5 @@ See also
 [5]: https://k40laser.se/
 [6]: https://k40laser.se/watercooling/top-2-reasons-why-your-laser-tube-dies/
 [7]: https://github.com/dimsumlabs/lasercutter/blob/master/tests/README.md
+[8]: https://www.scorchworks.com/K40whisperer/k40whisperer.html
+[9]: https://github.com/dimsumlabs/k40_whisperer
