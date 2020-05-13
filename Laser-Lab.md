@@ -4,8 +4,8 @@
 Startup
 =======
 
-**Do not use the machine without an introduction by someone who knows
-how to use it!**
+*Do not use the machine without an introduction by someone who knows
+how to use it!*
 
  1. Turn on laser cooling. The little display shows the laser
     temperature.
@@ -99,8 +99,8 @@ In case something goes wrong
 Maintenance of optics
 =====================
 
-**Running the laser through dirty optics will make the optics absorb
-laser radiation and quickly deteriorate and eventually break.**
+*Running the laser through dirty optics will make the optics absorb
+laser radiation and quickly deteriorate and eventually break.*
 
 With the laser cutter off, open the lid, and move the head towards
 you. Then visually inspect the mirrors and lens to see if they’re
