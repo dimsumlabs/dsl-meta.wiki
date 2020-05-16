@@ -159,6 +159,12 @@ Software
     connected by USB.
 
 
+Spare parts
+===========
+
+  * Lens: ⌀ 12mm, f = 50.8mm
+
+
 See also
 ========
 
