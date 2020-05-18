@@ -8,12 +8,12 @@ Startup
 how to use it!*
 
  1. Turn on laser cooling. The little display shows the laser
-    temperature.
+    temperature. If the display is not on, make sure that the white
+    USB cable is connected to the computer.
     
     ![Photo of plug for laser cooling](images/laser-cooling.jpg)
     
-    *If the laser cooling is not on, then the laser tube will overheat
-    and get destroyed!*
+    *Without cooling, the laser tube will overheat and be destroyed!*
 
  2. Turn on the laser cutter via the top control panel.
  
