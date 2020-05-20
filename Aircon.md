@@ -20,6 +20,8 @@ Usage and maintenance
   
     ![Photo of the mains plug](images/aircon-plug.jpg)
 
+    Note that to avoid overloading other power circuits, this powerboard is dedicated to the aircon.  If there
+    is anything else plugged in, it should be removed.
 
 Data
 ====
