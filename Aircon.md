@@ -28,6 +28,9 @@ Data
 
   * Model: MWH-18CM3N1
   
+    (Searching the web for *MWH-18CM3* brings up aircons that look
+    identical.)
+  
   * S/N: 01291204206315516130567
 
 ![Photo of the label inside](images/aircon-label.jpg)
