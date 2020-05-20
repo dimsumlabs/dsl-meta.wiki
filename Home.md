@@ -17,6 +17,8 @@ Add any documentation about projects and the space here.
   * [Dosimetry][4] (nuclear lab)
   
   * [Door][5]
+  
+  * [Aircon][9]
 
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
@@ -26,3 +28,4 @@ Add any documentation about projects and the space here.
 [6]: images/floor-plan.svg
 [7]: images/furniture.svg
 [8]: Laser-Lab
+[9]: Aircon
