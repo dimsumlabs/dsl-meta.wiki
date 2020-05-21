@@ -19,6 +19,8 @@ Add any documentation about projects and the space here.
   * [Door][5]
   
   * [Aircon][9]
+  
+  * [Loo][10] (toilet)
 
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
@@ -29,3 +31,4 @@ Add any documentation about projects and the space here.
 [7]: images/furniture.svg
 [8]: Laser-Lab
 [9]: Aircon
+[10]: Loo
