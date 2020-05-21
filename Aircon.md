@@ -15,7 +15,7 @@ Usage and maintenance
       
       + Turn *off* the fan on the other side of the space.
     
-  * If the aircon doesn’t work anymore, consider replacing the 13 A
+  * If the aircon doesn’t work anymore, consider replacing the ≥ 14 A
     fuse in the mains plug.
   
     ![Photo of the mains plug](images/aircon-plug.jpg)
