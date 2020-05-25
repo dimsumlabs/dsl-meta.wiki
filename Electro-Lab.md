@@ -1,5 +1,7 @@
 ![Photo of lab][3]
 
+Not to be confused with the Paris hackerspace [Electrolab][9].
+
 Equipment
 =========
 
@@ -39,3 +41,4 @@ Equipment
 [6]: images/lead-acid-batteries-and-charger.jpg
 [7]: images/solar-panel-top.jpg
 [8]: images/solar-panel-bottom.jpg
+[9]: https://wiki.hackerspaces.org/Electrolab
