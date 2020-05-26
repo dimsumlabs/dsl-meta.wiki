@@ -21,6 +21,8 @@ Add any documentation about projects and the space here.
   * [Aircon][9]
   
   * [Loo][10] (toilet)
+  
+  * [Merch][11]
 
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
@@ -32,3 +34,4 @@ Add any documentation about projects and the space here.
 [8]: Laser-Lab
 [9]: Aircon
 [10]: Loo
+[11]: Merch
