@@ -1,7 +1,7 @@
 T-Shirts
 ========
 
-[Photo of T-shirt](images/T-shirt.jpg)
+![Photo of T-shirt](images/T-shirt.jpg)
 
   * Price: 200 HKD
   
@@ -11,7 +11,7 @@ T-Shirts
 Stickers
 ========
 
-[Photo of stickers](images/stickers.jpg)
+![Photo of stickers](images/stickers.jpg)
 
   * Price: 30 HKD for a set of six
   
@@ -21,7 +21,7 @@ Stickers
 Arduino kit
 ===========
 
-[Photo of Arduino kit](images/Arduino-kit.jpg)
+![Photo of Arduino kit](images/Arduino-kit.jpg)
 
   * Price: ? (commission to Hamish?)
 
@@ -29,7 +29,7 @@ Arduino kit
 Raspberry Pi kit
 ================
 
-[Photo of Raspberry Pi kit](images/Raspberry-Pi-kit.jpg)
+![Photo of Raspberry Pi kit](images/Raspberry-Pi-kit.jpg)
   
   * Price: ? (commission to Hamish?)
 
