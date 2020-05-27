@@ -11,7 +11,7 @@ Usage and maintenance
         ![Photo of the air vent
         control](images/aircon-vent-control.jpg)
         
-      + Close all windows in the space.
+      + Close all the windows and doors in the space.
       
       + Turn *off* the fan on the other side of the space.
     
