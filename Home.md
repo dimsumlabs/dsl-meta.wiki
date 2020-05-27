@@ -1,3 +1,5 @@
+IRC: [#dimsumlabs (Freenode)][13]
+
 Add any documentation about projects and the space here.
 
   * [Floor plan][12]
@@ -32,3 +34,4 @@ Add any documentation about projects and the space here.
 [10]: Loo
 [11]: Merch
 [12]: Floor-plan
+[13]: irc://irc.freenode.net/#dimsumlabs
