@@ -16,6 +16,8 @@ Add any documentation about projects and the space here.
   
   * [Laser Lab][8]
   
+  * [CNC Lab][15]
+  
   * [Dosimetry][4] (nuclear lab)
   
   * [Door][5]
@@ -40,3 +42,4 @@ Add any documentation about projects and the space here.
 [12]: Floor-plan
 [13]: irc://irc.freenode.net/#dimsumlabs
 [14]: https://lists.dimsumlabs.com/mailman/listinfo
+[15]: CNC-Lab
