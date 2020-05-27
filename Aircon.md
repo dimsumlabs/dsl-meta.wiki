@@ -15,13 +15,14 @@ Usage and maintenance
       
       + Turn *off* the fan on the other side of the space.
     
-  * If the aircon doesn’t work anymore, consider replacing the ≥ 14 A
-    fuse in the mains plug.
+  * If the aircon doesn’t work anymore, consider replacing the fuse in
+    the mains plug.
   
     ![Photo of the mains plug](images/aircon-plug.jpg)
 
-    Note that to avoid overloading other power circuits, this powerboard is dedicated to the aircon.  If there
-    is anything else plugged in, it should be removed.
+    Note that to avoid overloading other power circuits, this
+    powerboard is dedicated to the aircon. If there is anything else
+    plugged in, it should be removed.
 
 Data
 ====
