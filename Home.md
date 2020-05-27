@@ -1,4 +1,8 @@
-IRC: [#dimsumlabs (Freenode)][13]
+Communication:
+
+  * IRC: [#dimsumlabs (Freenode)][13]
+
+  * [Mailing lists][14]
 
 Add any documentation about projects and the space here.
 
@@ -35,3 +39,4 @@ Add any documentation about projects and the space here.
 [11]: Merch
 [12]: Floor-plan
 [13]: irc://irc.freenode.net/#dimsumlabs
+[14]: https://lists.dimsumlabs.com/mailman/listinfo
