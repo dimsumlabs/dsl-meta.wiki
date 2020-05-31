@@ -7,6 +7,8 @@ Communication:
 Add any documentation about projects and the space here.
 
   * [Floor plan][12]
+  
+  * [Wiring][16]
 
   * [Pink Grow Lab][1] (tendrils factory)
 
@@ -43,3 +45,4 @@ Add any documentation about projects and the space here.
 [13]: irc://irc.freenode.net/#dimsumlabs
 [14]: https://lists.dimsumlabs.com/mailman/listinfo
 [15]: CNC-mill
+[16]: Wiring
