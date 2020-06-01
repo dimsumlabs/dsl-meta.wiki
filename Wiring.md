@@ -4,7 +4,7 @@ Manually exported schematic:
 
 [![Wiring schematic][1]][1]
 
-Manually exported layout showing the position of the boxes:
+Manually exported layout showing the positions of the boxes:
 
 [![Wiring layout][3]][3]
 
