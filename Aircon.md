@@ -15,11 +15,10 @@ Usage and maintenance
       
       + Turn *off* the fan on the other side of the space.
     
-  * If the aircon doesn’t work anymore:
-  
-      + Consider replacing the fuse in the mains plug.
-      
-      + Next to the socket there is a switch. Check that its position.
+  * If the aircon doesn’t work anymore, check the switch next to the
+    socket.
+    
+    ![Photo of aircon plug and switch](images/aircon-plug.jpg)
 
 
 Data
