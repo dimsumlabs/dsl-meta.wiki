@@ -4,6 +4,10 @@ Manually exported schematic:
 
 [![Wiring schematic][1]][1]
 
+Manually exported layout showing the position of the boxes:
+
+[![Wiring layout][3]][3]
+
 
 Main fuse box
 =============
@@ -24,3 +28,4 @@ The guard has the keys.
 
 [1]: https://raw.githubusercontent.com/dimsumlabs/dsl-meta/master/wiring/Wiring/Wiring.svg
 [2]: https://github.com/dimsumlabs/dsl-meta/blob/master/wiring/
+[3]: https://raw.githubusercontent.com/dimsumlabs/dsl-meta/master/wiring/Wiring/Wiring-brd.svg
