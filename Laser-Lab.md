@@ -166,6 +166,8 @@ Spare parts
 
   * Mirror: gold plated copper ([Taobao][10])
   
+    ![Screenshot of Taobao offer](images/laser-mirror-on_Taobao.png)
+  
     These mirrors have high reflectivity, good quality, and they are
     durable. See feklee’s thread on the Maker Forums: [Which mirrors
     for 80W machine? (glass tube)][11]
