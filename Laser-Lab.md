@@ -148,6 +148,8 @@ USB connections
 Laser tube
 ==========
 
+![Photo of laser tube](images/laser-tube.jpg)
+
 For information about operating and maintaining the laser tube, there
 is a [PDF document][12].
 
