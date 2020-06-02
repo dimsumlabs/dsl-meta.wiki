@@ -164,7 +164,14 @@ Software
 Spare parts
 ===========
 
-  * Lens: ⌀ 12mm, f = 50.8mm
+  * Mirror: gold plated copper ([Taobao][10])
+  
+    These mirrors have high reflectivity, good quality, and they are
+    durable. See feklee’s thread on the Maker Forums: [Which mirrors
+    for 80W machine? (glass tube)][11]
+
+  * Lens: ⌀ 12mm, f = 50.8mm (high quality imported, ideally – there
+    are quality differences!)
 
 
 See also
@@ -188,3 +195,5 @@ See also
 [7]: https://github.com/dimsumlabs/lasercutter/blob/master/tests/README.md
 [8]: https://www.scorchworks.com/K40whisperer/k40whisperer.html
 [9]: https://github.com/dimsumlabs/k40_whisperer
+[10]: https://item.taobao.com/item.htm?id=8184736135
+[11]: https://forum.makerforums.info/t/which-mirrors-for-80w-machine-glass-tube/80410
