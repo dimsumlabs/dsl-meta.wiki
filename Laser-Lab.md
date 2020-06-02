@@ -110,6 +110,8 @@ rub particles into sensitive optics.
     
 ![Photo of laser cutter head](images/laser-head.jpg)
 
+![Material for lens cleaning](images/laser-lens-cleaning.jpg)
+
 
 Webcam
 ======
