@@ -145,6 +145,13 @@ USB connections
         provided with the lasercutter.
 
 
+Laser tube
+==========
+
+For information about operating and maintaining the laser tube, there
+is a [PDF document][12].
+
+
 Software
 ========
 
@@ -199,3 +206,4 @@ See also
 [9]: https://github.com/dimsumlabs/k40_whisperer
 [10]: https://item.taobao.com/item.htm?id=8184736135
 [11]: https://forum.makerforums.info/t/which-mirrors-for-80w-machine-glass-tube/80410
+[12]: images/laser-tube-cautions.pdf
