@@ -42,6 +42,9 @@ a simple test prior to running your full job.*
         
         ![Photo of laser in focus](images/laser-in-focus.jpg)
 
+    *If the beam is still out of focus, then the tilt angle of the red
+    laser needs readjustment.*
+
  2. On the machine adjust laser power via the top control panel. The
     Power should *not* be over 60–70% due to limitations of these K40
     type laser cutters. Read about the [top 2 reasons why your laser
