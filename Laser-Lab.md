@@ -54,7 +54,13 @@ a simple test prior to running your full job.*
  
      1. Initialize the laser cutter.
 
-     2. Load your design.
+     2. Load your design (colors are 100% RGB):
+     
+          * Red lines: cut
+          
+          * Blue lines: vector engrave (mark)
+          
+          * Black: raster engrave
 
      3. You can move the top left corner of your design around on the
         screen and it will move the laser head accordingly.
