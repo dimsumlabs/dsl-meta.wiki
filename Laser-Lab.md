@@ -7,24 +7,16 @@ Startup
 *Do not use the machine without an introduction by someone who knows
 how to use it!*
 
- 1. Turn on laser cooling. The little display shows the laser
-    temperature. If the display is not on, make sure that the white
-    USB cable is connected to the computer.
-    
-    ![Photo of plug for laser cooling](images/laser-cooling.jpg)
-    
-    *Without cooling, the laser tube will overheat and be destroyed!*
-
- 2. Turn on the laser cutter via the top control panel.
+ 1. Turn on the laser cutter via the top control panel.
  
     ![Photo of top control panel](images/laser-top-panel.jpg)
 
- 3. Make sure that the exhaust fan is on. It can be toggled using the
+ 2. Make sure that the exhaust fan is on. It can be toggled using the
     red button on the right side of the front control panel.
  
     ![Photo of front control panel](images/laser-front-panel.jpg)
 
- 4. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
+ 3. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
 
     ![K40 Whisperer
     icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
@@ -33,8 +25,8 @@ how to use it!*
 Lasering
 ========
 
-*Each medium is different and will require different settings. Laser a
-simple test prior to running your full job.*
+*Each material is different and will require different settings. Laser
+a simple test prior to running your full job.*
 
  1. Place your material on the bed, and adjust the focus:
 
@@ -52,8 +44,8 @@ simple test prior to running your full job.*
 
  2. On the machine adjust laser power via the top control panel. The
     Power should *not* be over 60–70% due to limitations of these K40
-    type laser cutters. Read about the ([top 2 reasons why your laser
-    tube dies][2]).
+    type laser cutters. Read about the [top 2 reasons why your laser
+    tube dies][2].
 
  3. In K40 Whisperer:
  
@@ -72,8 +64,14 @@ simple test prior to running your full job.*
 
       * [Hamish’s tests][7]
 
- 4. Double check on the small OLED display that the laser temperature
-    is OK, then start cutting.
+ 4. Check on the small OLED display that the laser temperature is OK.
+
+    ![Photo of water temperature
+    display](images/laser-temperature.jpg)
+    
+    *Without cooling, the laser tube will overheat and be destroyed!*
+    
+ 5. Start cutting.
 
 
 Shutdown
@@ -129,8 +127,6 @@ USB connections
   * *Blue USB cable* connects to the laser cutter controller.
   
   * *White USB cable* connects to a hub with:
-    
-      * power supply for OLED temperature display
       
       * web cam
         
@@ -142,7 +138,7 @@ USB connections
         ![Photo of dongle](images/laser-dongle.jpg)
         
         The dongle is required for CorelLaser, the original software
-        provided with the lasercutter.
+        provided with the laser cutter.
 
 
 Laser tube
