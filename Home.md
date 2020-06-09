@@ -1,6 +1,6 @@
 Communication:
 
-  * IRC: [#dimsumlabs (Freenode)][13]
+  * [IRC][13]
 
   * [Mailing lists][14]
 
@@ -42,7 +42,7 @@ Add any documentation about projects and the space here.
 [10]: Loo
 [11]: Merch
 [12]: Floor-plan
-[13]: irc://irc.freenode.net/#dimsumlabs
+[13]: IRC
 [14]: https://lists.dimsumlabs.com/mailman/listinfo
 [15]: CNC-mill
 [16]: Wiring
