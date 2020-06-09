@@ -1,5 +1,5 @@
 Channel: [#dimsumlabs (Freenode)][1]
 
-![](images/)
+![Photo of our IRC wall](images/IRC-wall.jpg)
 
 [1]: irc://irc.freenode.net/#dimsumlabs
