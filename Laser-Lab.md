@@ -98,7 +98,16 @@ In case something goes wrong
   * Never open the lid while the laser is running! Even if something
     is seriously wrong, turn the power off before opening the lid.
 
-    Reason: This is hacked machine, and the interlock may be broken.
+    This is a basic safety precaution - the lid is there to protect your
+    eyes from the laser beam.  Some laser cutters have an interlock
+    to turn off the laser if the lid is opened, but in an emergency, the
+    clearest and simplest training is: "turn off the power".
+
+    The interlock (if present and working) is an extra safety feature to
+    help keep untrained people safe around the equipment - in the same way
+    that you don't use the lift in a building during a fire alarm, the lift
+    might be working, the building might not be on fire, but you don't want
+    to risk your eyesight on that.
 
   * The job may be cancelled or paused in K40 Whisperer.
 
