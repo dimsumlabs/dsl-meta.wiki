@@ -7,16 +7,25 @@ Startup
 *Do not use the machine without an introduction by someone who knows
 how to use it!*
 
- 1. Turn on the laser cutter via the top control panel.
+ 1. Take a frozen water bottle from the freezer.
+ 
+    ![Photo of frozen water bottles](images/laser-frozen-bottles.jpg)
+ 
+ 2. Put the water bottle into the water tank and wait until the
+    temperature drops below 20 ℃.
+ 
+    ![Photo of water tank](images/laser-water-tank.jpg)
+
+ 3. Turn on the laser cutter via the top control panel.
  
     ![Photo of top control panel](images/laser-top-panel.jpg)
 
- 2. Make sure that the exhaust fan is on. It can be toggled using the
+ 4. Make sure that the exhaust fan is on. It can be toggled using the
     red button on the right side of the front control panel.
  
     ![Photo of front control panel](images/laser-front-panel.jpg)
 
- 3. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
+ 5. Turn on the PC, boot into Ubuntu, and start [K40 Whisperer][3].
 
     ![K40 Whisperer
     icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
@@ -24,9 +33,6 @@ how to use it!*
 
 Lasering
 ========
-
-*Each material is different and will require different settings. Laser
-a simple test prior to running your full job.*
 
  1. Place your material on the bed, and adjust the focus:
 
@@ -73,21 +79,32 @@ a simple test prior to running your full job.*
 
       * [Hamish’s tests][7]
 
- 4. Check on the small OLED display that the laser temperature is OK.
+ 4. Double check the water cooling system:
+ 
+      . The water temperature needs to be between 15 and 20 ℃. Read
+        about the [top 2 reasons why your laser tube dies][2].
+      
+      . The pump needs to be running.
+    
+    *Without cooling, the laser tube will overheat and get destroyed!*
 
-    ![Photo of water temperature
-    display](images/laser-temperature.jpg)
-    
-    *Without cooling, the laser tube will overheat and be destroyed!*
-    
- 5. Start cutting.
+ 5. Do a test cut with the material you are going to use, e.g. cut a
+    small circle.
+
+ 6. Start cutting. During cutting, regularly check the water
+    temperature. Replace the frozen water bottle with a new one, if
+    necessary.
 
 
 Shutdown
 ========
 
-When shutting down, only after turning off the laser cutter, turn off
-the cooling.
+After shutting down, take care of the water cooling system:
+
+  * Put the water bottle back into the freezer.
+  
+  * Firmly close the lid of the water tank to prevent dust particles
+    from entering.
 
 
 In case something goes wrong
@@ -127,6 +144,16 @@ rub particles into sensitive optics.
 ![Photo of laser cutter head](images/laser-head.jpg)
 
 ![Material for lens cleaning](images/laser-lens-cleaning.jpg)
+
+
+Maintenance of water cooling
+============================
+
+  * Replace the water in the water tank at least once per month. This
+    is to prevent stuff from growing in there.
+    
+  * Only use distilled water. (available in the 7-Eleven, e.g. *Vita
+    Pure Distilled Water*)
 
 
 Webcam
