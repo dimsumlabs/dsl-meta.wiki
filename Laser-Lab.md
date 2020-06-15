@@ -1,5 +1,8 @@
 ![Photo of lab](images/laser-lab.jpg)
 
+[![Annotated photo of laser
+bed](images/laser-bed-dimensions.jpg)](images/hires/laser-bed-dimensions.png)
+
 
 Startup
 =======
