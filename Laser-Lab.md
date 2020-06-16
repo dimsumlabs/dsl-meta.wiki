@@ -84,10 +84,13 @@ Lasering
 
  4. Double check the water cooling system:
  
-      . The water temperature needs to be between 15 and 20 ℃. Read
-        about the [top 2 reasons why your laser tube dies][2].
-      
-      . The pump needs to be running.
+      * The water temperature needs to be between 15 and 20 ℃. Running
+        the laser at Hong Kong room temperature can cause [mode
+        bouncing][13], and it leads to early tube decay. Read about
+        the [top 2 reasons why your laser tube dies][2]. Running the
+        laser below 15 ℃ risks tube failure due to thermal stress.
+
+      * The pump needs to be running.
     
     *Without cooling, the laser tube will overheat and get destroyed!*
 
@@ -253,3 +256,4 @@ See also
 [10]: https://item.taobao.com/item.htm?id=8184736135
 [11]: https://forum.makerforums.info/t/which-mirrors-for-80w-machine-glass-tube/80410
 [12]: images/laser-tube-cautions.pdf
+[13]: https://forum.makerforums.info/t/tube-firing-in-tem01-mode-bouncing/80485
