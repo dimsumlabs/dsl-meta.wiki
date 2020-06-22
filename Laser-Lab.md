@@ -197,8 +197,17 @@ Laser tube
 
 ![Photo of laser tube](images/laser-tube.jpg)
 
-For information about operating and maintaining the laser tube, there
-is a [PDF document][12].
+Specs:
+
+  * Maximum operating current: 22 A
+  
+  * Starting voltage: 19 kV
+
+Documents (PDF):
+
+  * [Cautions][12]
+  
+  * [Specs][14] (retrieved from [EFR Laser][15])
 
 
 Software
@@ -257,3 +266,5 @@ See also
 [11]: https://forum.makerforums.info/t/which-mirrors-for-80w-machine-glass-tube/80410
 [12]: images/laser-tube-cautions.pdf
 [13]: https://forum.makerforums.info/t/tube-firing-in-tem01-mode-bouncing/80485
+[14]: images/laser-tube-specs.pdf
+[15]: http://efrlaser.com/4-co2-laser-tube/200481/
