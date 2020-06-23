@@ -34,6 +34,14 @@ Hydroponics
 
 There are two solutions, A and B. Use 1 part of each to 200 parts of water.
 
+
+Parasites
+=========
+
+The end of our mikania tendril experiment:
+
+<iframe src="https://archive.org/embed/dsl-mikania-bugs" width="640" height="480" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
 [1]: images/plants.jpg
 [2]: images/grow_lamp.jpg
 [3]: images/rooting_powder.jpg
