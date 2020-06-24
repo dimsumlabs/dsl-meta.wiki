@@ -38,11 +38,14 @@ There are two solutions, A and B. Use 1 part of each to 200 parts of water.
 Parasites
 =========
 
-The end of our mikania tendril experiment:
+The end of the Mikania tendril experiment at our 2020-06-23 Hackjam:
 
-<iframe src="https://archive.org/embed/dsl-mikania-bugs" width="640" height="480" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+![Photo of dying Mikania](images/dying-Mikania.jpg)
+
+Look closely: [Video recorded through microscope][5]
 
 [1]: images/plants.jpg
 [2]: images/grow_lamp.jpg
 [3]: images/rooting_powder.jpg
 [4]: images/hydroponics.jpg
+[5]: https://archive.org/embed/dsl-mikania-bugs
