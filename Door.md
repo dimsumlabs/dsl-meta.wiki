@@ -1,20 +1,29 @@
+Documentation:
+
+  * Adam Höse’s article *Hackman (DSL Door)* on page 210 in [The Field
+Guide to Hacking][1].
+
+  * Git repo [hackman][2]
+
+Photos:
+
   * Outside:
   
-    ![Photo of door mechanism from outside][1]
+    ![Photo of door mechanism from
+    outside](images/door-from-outside.jpg)
     
   * Inside:
   
-    ![Photo of door mechanism from inside][2]
+    ![Photo of door mechanism from
+    inside](images/door-from-inside.jpg)
 
   * Door plates:
 
-    ![Drawing of door plates][3]
+    ![Drawing of door plates](images/door-plates.jpg)
     
   * Connections:
 
-    ![Drawing of connections][4]
+    ![Drawing of connections](images/door-connections.jpg)
 
-[1]: images/door-from-outside.jpg
-[2]: images/door-from-inside.jpg
-[3]: images/door-plates.jpg
-[4]: images/door-connections.jpg
+[1]: https://www.tfgth.com/
+[2]: https://github.com/dimsumlabs/dsl-meta
