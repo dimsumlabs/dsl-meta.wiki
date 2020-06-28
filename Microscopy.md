@@ -10,10 +10,10 @@ for Android for connecting to webcams, such as [USB Camera][1].
 Example photos
 --------------
 
-![Photo of LED next to 10kΩ resistor](images/microscopy-of-PCB.jpg)
+![Photo of LED next to 10kΩ resistor](images/microscopy-of-PCB.jpg)  
 PCB
 
-![Photo of sweat on finger](images/microscopy-of-finger.jpg)
+![Photo of sweat on finger](images/microscopy-of-finger.jpg)  
 Sweaty finger
 
 
