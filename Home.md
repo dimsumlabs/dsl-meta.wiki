@@ -10,6 +10,8 @@ Add any documentation about projects and the space here.
   
   * [Wiring][16]
 
+  * [Microscopy][17]
+
   * [Pink Grow Lab][1] (tendrils factory)
 
   * [Electro Lab][2] (soldering and more)
@@ -46,3 +48,4 @@ Add any documentation about projects and the space here.
 [14]: https://lists.dimsumlabs.com/mailman/listinfo
 [15]: CNC-mill
 [16]: Wiring
+[17]: Microscopy
