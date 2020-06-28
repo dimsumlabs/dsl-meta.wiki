@@ -7,6 +7,11 @@ To take a picture or video with Felix’ camera, connect to it via USB.
 It is a hacked C920 webcam in a case with a CS mount. There are apps
 for Android for connecting to webcams, such as [USB Camera][1].
 
+The magnification through the camera appears much bigger than through
+the eyepiece. The reason is the tiny 1/3″ sensor of the camera, which
+does not cover the entire field of view.
+
+
 Example photos
 --------------
 
