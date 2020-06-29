@@ -11,6 +11,8 @@ Add any documentation about projects and the space here.
   * [Wiring][16]
 
   * [Microscopy][17]
+  
+  * [Chem lab][18]
 
   * [Pink Grow Lab][1] (tendrils factory)
 
@@ -49,3 +51,4 @@ Add any documentation about projects and the space here.
 [15]: CNC-mill
 [16]: Wiring
 [17]: Microscopy
+[18]: Chem-Lab
