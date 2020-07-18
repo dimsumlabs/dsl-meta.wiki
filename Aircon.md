@@ -19,6 +19,28 @@ Usage and maintenance
     socket.
     
     ![Photo of aircon plug and switch](images/aircon-plug.jpg)
+    
+  * If the aircon drips, the tray and hose may be full of gunk:
+  
+    ![Photo of aircon dripping](images/aircon-dripping.jpg)
+    
+    To fix it:
+    
+     1. Open the aircon.
+     
+     2. Pull it towards you.
+     
+        ![Photo of aircon pulled inward](images/aircon-pulled-inward.jpg)
+     
+     3. Unscrew the screws holding the tray in place. Make sure to
+        secure the screwdriver (with a thread) and the tray to avoid
+        it from falling down.
+        
+     4. Clean everything and reassemble.
+     
+     5. Enjoy the clean hose:
+     
+        ![Photo of clean aircon hose](images/aircon-clean-hose.jpg)
 
 
 Data
