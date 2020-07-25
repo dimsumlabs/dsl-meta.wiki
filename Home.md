@@ -4,7 +4,9 @@ Communication:
 
   * [Mailing lists][14]
 
-Add any documentation about projects and the space here.
+Add any documentation about projects, events, and the space here.
+
+  * [HOPE 2020][19]
 
   * [Floor plan][12]
   
@@ -52,3 +54,4 @@ Add any documentation about projects and the space here.
 [16]: Wiring
 [17]: Microscopy
 [18]: Chem-Lab
+[19]: Hope-2020
