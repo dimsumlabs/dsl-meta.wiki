@@ -1,3 +1,5 @@
+![Photo of the space illuminated by the grow lamp](images/DSL.jpg)
+
 Communication:
 
   * [IRC][13]
