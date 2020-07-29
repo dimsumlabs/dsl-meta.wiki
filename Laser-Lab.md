@@ -154,12 +154,28 @@ rub particles into sensitive optics.
 
 Maintenance of water cooling
 ============================
-
-  * Replace the water in the water tank at least once per month. This
-    is to prevent stuff from growing in there.
     
   * Only use distilled water. (available in the 7-Eleven, e.g. *Vita
     Pure Distilled Water*)
+    
+  * Without additional treatment, algae, bacteria, and mould will
+    appear in the system within days. To prevent that:
+    
+      - Exchange the water about once per month.
+      
+      - Use an additive. There is opposing information on the
+        Internet. Important is to keep the *conductivity* of the water
+        *low*. The article [Laser Water Coolants & Additives][16] on
+        lasergods.com suggests: *“Testing has shown that 6 ml of Clorox
+        with 5 gallons of water gets a conductivity reading in the
+        neighborhood of 40µS/cm and this is a sufficient amount to
+        inhibit the growth of bacteria and algae.”*
+
+        To test the conductivity, mix the additive well, then use a
+        conductivity meter.
+        
+        ![Photo of conductivity meter in
+        water](images/laser-conductivity.jpg)
 
 
 Webcam
@@ -268,3 +284,4 @@ See also
 [13]: https://forum.makerforums.info/t/tube-firing-in-tem01-mode-bouncing/80485
 [14]: images/laser-tube-specs.pdf
 [15]: http://efrlaser.com/4-co2-laser-tube/200481/
+[16]: https://lasergods.com/laser-water-coolants-additives/#Clorox_Bleach
