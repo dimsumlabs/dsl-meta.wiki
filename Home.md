@@ -1,4 +1,4 @@
-![Photo of the space illuminated by the grow lamp](images/DSL.jpg)
+[![Photo of the space illuminated by the grow lamp][20]][21]
 
 Communication:
 
@@ -57,3 +57,5 @@ Add any documentation about projects, events, and the space here.
 [17]: Microscopy
 [18]: Chem-Lab
 [19]: Hope-2020
+[20]: images/DSL.jpg
+[21]: images/hires/DSL.jpg
