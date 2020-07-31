@@ -9,6 +9,8 @@ Communication:
 Add any documentation about projects, events, and the space here.
 
   * [HOPE 2020][19]
+  
+  * [WiFi Lights][22] (ceiling)
 
   * [Floor plan][12]
   
@@ -59,3 +61,4 @@ Add any documentation about projects, events, and the space here.
 [19]: Hope-2020
 [20]: images/DSL.jpg
 [21]: images/hires/DSL.jpg
+[22]: Wifi-Lights

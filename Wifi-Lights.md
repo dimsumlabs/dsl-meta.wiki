@@ -1,0 +1,14 @@
+![Closeup photo of the WiFi Lights](images/wifi-lights.jpg)
+
+Web interfaces to change the light color:
+
+  * [Helios][2]
+  
+  * [Helios 2][3] (alternative UI)
+  
+For more information, read about Lionello Lunesu’s project *WiFi
+Lights* on pages 82 to 87 in [The Field Guide to Hacking][1].
+
+[1]: https://www.tfgth.com/
+[2]: http://helios.lan/
+[3]: http://helios2.lan/
