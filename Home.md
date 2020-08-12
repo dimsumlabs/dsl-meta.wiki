@@ -6,9 +6,9 @@ Communication:
 
   * [Mailing lists][14]
 
-Add any documentation about projects, events, and the space here.
+  * [Code of conduct][23]
 
-  * [HOPE 2020][19]
+Add any documentation about projects, events, and the space here.
   
   * [WiFi Lights][22] (ceiling)
 
@@ -62,3 +62,4 @@ Add any documentation about projects, events, and the space here.
 [20]: images/DSL.jpg
 [21]: images/hires/DSL.jpg
 [22]: Wifi-Lights
+[23]: https://github.com/dimsumlabs/dsl-formal/blob/master/code_of_conduct.md
