@@ -1,7 +1,24 @@
 ![Photo of lab](images/laser-lab.jpg)
 
+
+Dimensions
+==========
+
 [![Annotated photo of laser
 bed](images/laser-bed-dimensions.jpg)](images/hires/laser-bed-dimensions.png)
+
+Outlines:
+
+  * *Pink:* Bed that can be moved up and down to focus.
+  
+  * *Dark green:* Space in which the bed moves up and down. The
+    material dimensions need to be smaller than this.
+  
+  * *Orang:* Grill, which is a bit lower than the frame of the bed.
+  
+The *maximum head position* defines the maximum area that can be cut.
+Note that, due to a design flaw, the machine cannot in the upper part
+of the bed.
 
 
 Startup
