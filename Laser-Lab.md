@@ -14,7 +14,7 @@ Outlines:
   * *Dark green:* Space in which the bed moves up and down. The
     material dimensions need to be smaller than this.
   
-  * *Orang:* Grill, which is a bit lower than the frame of the bed.
+  * *Orange:* Grill, which is a bit lower than the frame of the bed.
   
 The *maximum head position* defines the maximum area that can be cut.
 Note that, due to a design flaw, the machine cannot in the upper part
