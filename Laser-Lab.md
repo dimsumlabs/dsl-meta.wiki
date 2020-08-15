@@ -17,8 +17,8 @@ Outlines:
   * *Orange:* Grill, which is a bit lower than the frame of the bed.
   
 The *maximum head position* defines the maximum area that can be cut.
-Note that, due to a design flaw, the machine cannot cut in the upper
-part of the bed.
+Note that – due to a design flaw – the machine cannot cut in the very
+top of the bed.
 
 
 Startup
