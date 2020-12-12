@@ -26,4 +26,4 @@ Photos:
     ![Drawing of connections](images/door-connections.jpg)
 
 [1]: https://www.tfgth.com/
-[2]: https://github.com/dimsumlabs/dsl-meta
+[2]: https://github.com/dimsumlabs/hackman
