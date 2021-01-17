@@ -1,3 +1,13 @@
+Web interface:
+
+  * From outside: [door.dimsumlabs.com][3]
+  
+  * From local WiFi network: [door.lan][4]
+  
+Via the interface, it is possible to pair an RFID card for opening the
+door. Note that the reader has issues reading Octopus cards reliably.
+Pairing a bank card appears to be more reliable.
+
 Documentation:
 
   * Adam Höse’s article *Hackman (DSL Door)* on page 210 in [The Field
@@ -27,3 +37,5 @@ Photos:
 
 [1]: https://www.tfgth.com/
 [2]: https://github.com/dimsumlabs/hackman
+[3]: https://door.dimsumlabs.com
+[4]: http://door.lan
