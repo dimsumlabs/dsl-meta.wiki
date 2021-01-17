@@ -3,7 +3,7 @@ Web interface:
   * From outside: [door.dimsumlabs.com][3]
   
   * From local WiFi network: [door.lan][4]
-  
+
 Via the interface, it is possible to pair an RFID card for opening the
 door. Note that the reader has issues reading Octopus cards reliably.
 Pairing a bank card appears to be more reliable.
@@ -14,6 +14,8 @@ Documentation:
 Guide to Hacking][1].
 
   * Git repo [hackman][2]
+  
+  * [Installation on Raspberry Pi][5]
 
 Photos:
 
@@ -39,3 +41,4 @@ Photos:
 [2]: https://github.com/dimsumlabs/hackman
 [3]: https://door.dimsumlabs.com
 [4]: http://door.lan
+[5]: https://github.com/dimsumlabs/hackman#installation-on-raspberry-pi
