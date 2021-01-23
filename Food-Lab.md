@@ -20,10 +20,10 @@ Machines:
       
       - Rated power: 2000 W
   
-    Note: Frying in the soldering area is not a bad idea. It is greasy
-    anyhow and has decent ventilation next to the window. If doing so,
-    be careful to avoid contact of food or tools with surfaces that
-    may be contaminated with lead or nasty chemicals.
+    Note: Frying in the [electro lab][3] is not a bad idea. It is
+    greasy anyhow and has decent ventilation next to the window. If
+    doing so, be careful to avoid contact of food or tools with
+    surfaces that may be contaminated with lead or nasty chemicals.
 
   * Fridge freezer combo:
   
@@ -55,3 +55,4 @@ Inspiration:
 
 [1]: https://foodhackingbase.org/
 [2]: https://en.wikipedia.org/wiki/3D_food_printing
+[3]: Electro-Lab
