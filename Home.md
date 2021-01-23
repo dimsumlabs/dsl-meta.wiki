@@ -9,7 +9,9 @@ Communication:
   * [Code of conduct][23]
 
 Add any documentation about projects, events, and the space here.
-  
+
+  * [Food lab][24]
+
   * [WiFi Lights][22] (ceiling)
 
   * [Floor plan][12]
@@ -63,3 +65,4 @@ Add any documentation about projects, events, and the space here.
 [21]: images/hires/DSL.jpg
 [22]: Wifi-Lights
 [23]: https://github.com/dimsumlabs/dsl-formal/blob/master/code_of_conduct.md
+[24]: Food-Lab
