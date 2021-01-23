@@ -10,7 +10,7 @@ Machines:
       
       - Serial No.: SN49090249
       
-      - Output: 700 W 2450 MHz
+      - Output: 700 W / 2450 MHz
   
   * Induction cooker:
   
