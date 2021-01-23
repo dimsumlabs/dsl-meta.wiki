@@ -14,7 +14,9 @@ Machines:
   
   * Induction cooker:
   
-      - Brand: IH-200
+      - Brand: Midea
+      
+      - Model: IH-200
       
       - Type: C20-SK2006
       
