@@ -49,6 +49,17 @@ Machines:
       
       - Capacity: 1.8 ℓ
 
+  * Oven:
+  
+      - Brand: Tefal
+      
+      - Model: 572331
+      
+      - 2900W
+      
+      - Limitations: only upper heat is functional
+      
+
 Inspiration:
 
   * [Food Hacking Base][1]
