@@ -1,4 +1,5 @@
-Meeting: [meet.jit.si/DimSumLabs][1]
+Channel: [DimSumLabs][1] (meet.jit.si)
+
 
 dsl-meet
 ========
