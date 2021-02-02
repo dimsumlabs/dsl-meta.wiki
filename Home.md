@@ -5,6 +5,8 @@ Communication:
   * [IRC][13]
 
   * [Mailing lists][14]
+  
+  * [Jitsi][25]
 
   * [Code of conduct][23]
 
@@ -66,3 +68,4 @@ Add any documentation about projects, events, and the space here.
 [22]: Wifi-Lights
 [23]: https://github.com/dimsumlabs/dsl-formal/blob/master/code_of_conduct.md
 [24]: Food-Lab
+[25]: Jitsi

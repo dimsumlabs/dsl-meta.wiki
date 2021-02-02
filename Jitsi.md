@@ -1,0 +1,14 @@
+Meeting: [meet.jit.si/DimSumLabs][1]
+
+dsl-meet
+========
+
+The server `meet.lan` in the [Electro Lab][4] sends status updates to
+our [IRC channel][2]. It also streams the soldering desk.
+
+For the setup, see the Git repo [dsl-meet][3].
+
+[1]: https://meet.jit.si/DimSumLabs
+[2]: IRC
+[3]: https://github.com/dimsumlabs/dsl-meet
+[4]: Electro-Lab
