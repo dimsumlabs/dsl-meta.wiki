@@ -1,5 +1,6 @@
 Channel: [DimSumLabs][1] (meet.jit.si)
 
+![Setup with dsl-meet](images/meet.jpg)
 
 The server `meet.lan` in the [Electro Lab][4] sends status updates to
 our [IRC channel][2]. It also streams the soldering desk. For the
