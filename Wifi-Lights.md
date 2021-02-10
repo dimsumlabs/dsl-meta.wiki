@@ -1,5 +1,8 @@
 ![Closeup photo of the WiFi Lights](images/wifi-lights.jpg)
 
+Idea to fix the *pinkness:* With the help of a camera, measure color
+temperature and tint, and adjust the light in a feedback loop.
+
 Web interfaces to change the light color:
 
   * [Helios][2]
