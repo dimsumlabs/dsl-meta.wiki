@@ -10,5 +10,7 @@ Wall
 
 SSH access: [pi@wall.lan][2]
 
+feklee created a backup of the SD card on 10 February 2021.
+
 [1]: irc://irc.freenode.net/#dimsumlabs
 [2]: ssh://pi@wall.lan
