@@ -12,9 +12,9 @@ Communication:
 
 Add any documentation about projects, events, and the space here.
 
-  * [3D lab][26]
+  * [3D Lab][26]
 
-  * [Food lab][24]
+  * [Food Lab][24]
 
   * [WiFi Lights][22] (ceiling)
 
@@ -24,7 +24,7 @@ Add any documentation about projects, events, and the space here.
 
   * [Microscopy][17]
   
-  * [Chem lab][18]
+  * [Chem Lab][18]
 
   * [Pink Grow Lab][1] (tendrils factory)
 
