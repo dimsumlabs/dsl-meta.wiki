@@ -1,3 +1,5 @@
+![Photo of 3D printers](images/3D-lab.jpg)
+
 Tevo Tarantula
 ==============
 
