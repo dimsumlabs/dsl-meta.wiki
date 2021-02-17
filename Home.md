@@ -12,6 +12,8 @@ Communication:
 
 Add any documentation about projects, events, and the space here.
 
+  * [3D lab][26]
+
   * [Food lab][24]
 
   * [WiFi Lights][22] (ceiling)
@@ -69,3 +71,4 @@ Add any documentation about projects, events, and the space here.
 [23]: https://github.com/dimsumlabs/dsl-formal/blob/master/code_of_conduct.md
 [24]: Food-Lab
 [25]: Jitsi
+[26]: 3D-Lab
