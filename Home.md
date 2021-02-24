@@ -9,22 +9,16 @@ Communication:
   * [Jitsi][25]
 
   * [Code of conduct][23]
+  
+  * [Merch][11]
 
-Add any documentation about projects, events, and the space here.
+Labs:
 
   * [Computer Lab][27]
 
   * [3D Lab][26]
 
   * [Food Lab][24]
-
-  * [WiFi Lights][22] (ceiling)
-
-  * [Floor plan][12]
-  
-  * [Wiring][16]
-
-  * [Microscopy][17]
   
   * [Chem Lab][18]
 
@@ -36,17 +30,25 @@ Add any documentation about projects, events, and the space here.
   
   * [Laser Lab][8]
   
+  * [Dosimetry][4] (nuclear lab)
+
+  * [Microscopy][17]
+  
   * [CNC mill][15]
   
-  * [Dosimetry][4] (nuclear lab)
+  * [Loo][10] (toilet)
+
+Backend:
+
+  * [WiFi Lights][22] (ceiling)
+
+  * [Floor plan][12]
+  
+  * [Wiring][16]
   
   * [Door][5]
   
   * [Aircon][9]
-  
-  * [Loo][10] (toilet)
-  
-  * [Merch][11]
 
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
