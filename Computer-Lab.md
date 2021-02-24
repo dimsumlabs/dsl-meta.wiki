@@ -9,8 +9,8 @@ Machines:
       - The document feeding unit at the top is missing. Position
         individual sheets in the center.
 
-      - The printer is hooked up to `wall.lan` for printing messages
-        from [IRC][2].
+      - The printer is hooked up to [wall.lan][3] for printing
+        messages from [IRC][2].
 
   * HP LaserJet Pro M1536dnf Multifunction Printer:
   
@@ -35,3 +35,4 @@ Machines:
 
 [1]: https://pcsupport.lenovo.com/il/en/products/DESKTOPS-AND-ALL-IN-ONES/THINKCENTRE-EDGE-DESKTOPS/THINKCENTRE-EDGE-71Z/7558/7558M1B/S1EBR97
 [2]: IRC
+[3]: ssh://pi@wall.lan
