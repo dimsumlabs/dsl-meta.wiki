@@ -12,6 +12,8 @@ Communication:
 
 Add any documentation about projects, events, and the space here.
 
+  * [Computer Lab][27]
+
   * [3D Lab][26]
 
   * [Food Lab][24]
@@ -72,3 +74,4 @@ Add any documentation about projects, events, and the space here.
 [24]: Food-Lab
 [25]: Jitsi
 [26]: 3D-Lab
+[27]: Computer-Lab
