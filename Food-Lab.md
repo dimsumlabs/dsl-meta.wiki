@@ -13,7 +13,7 @@ Machines:
       - Output: 700 W / 2450 MHz
   
   * Induction cooker:
-  
+
       - Brand: Midea
       
       - Model: IH-200
@@ -21,6 +21,8 @@ Machines:
       - Type: C20-SK2006
       
       - Rated power: 2000 W
+
+    ![Photo of frying potatoes](images/induction-cooker.jpg)
   
     Note: Frying in the [electro lab][3] is not a bad idea. It is
     greasy anyhow and has decent ventilation next to the window. If
