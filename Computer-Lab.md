@@ -19,7 +19,7 @@ Machines:
   * Lenovo ThinkCentre Edge 71z:
 
       - [Machine Info][1]: *Intel Core i3-2120 Processor,4GB,500GB
-        7200RPM S-ATA HDD,no diskette drive,All-In-One,Intel HD
+        7200RPM S-ATA HDD,no floppy disk drive,All-In-One,Intel HD
         Graphic,Slim DVD Recordable,Gigabit Ethernet,Windows 7 Home
         Premium 64*
 
