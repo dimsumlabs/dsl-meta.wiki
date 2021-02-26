@@ -8,9 +8,12 @@ Wall
 
 ![Photo of our IRC wall](images/IRC-wall.jpg)
 
-SSH access: [pi@wall.lan][2]
+  * SSH access: [pi@wall.lan][2]
+
+  * Git repo: [dsl-meet][3]
 
 feklee created a backup of the SD card on 10 February 2021.
 
 [1]: irc://irc.freenode.net/#dimsumlabs
 [2]: ssh://pi@wall.lan
+[3]: https://github.com/dimsumlabs/dsl-wall
