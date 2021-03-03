@@ -15,7 +15,7 @@ Machines:
       - Possibly, we have the variant of the LQ-590 that supports
         Chinese characters: [LQ-590K][5]
         
-        See also: [ESC/PK manual][4]
+        See also: [ESC/PK2 manual][4]
 
   * HP LaserJet Pro M1536dnf Multifunction Printer:
   
@@ -41,5 +41,5 @@ Machines:
 [1]: https://pcsupport.lenovo.com/il/en/products/DESKTOPS-AND-ALL-IN-ONES/THINKCENTRE-EDGE-DESKTOPS/THINKCENTRE-EDGE-71Z/7558/7558M1B/S1EBR97
 [2]: IRC
 [3]: ssh://pi@wall.lan
-[4]: https://thu-skyworks.org/images/e/ee/EPSON_ESC-P%E3%80%81ESC-P2%E3%80%81ESC-PK%E3%80%81ESC-PK2_%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97.pdf
+[4]: https://www.epson.com.cn/Apps/tech_support/GuideDriveContent.aspx?ColumnId=275&ArticleId=4695
 [5]: https://epson.com.cn/products/dot/1057/Epson_LQ_590K/
