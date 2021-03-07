@@ -12,6 +12,18 @@ Communication:
   
   * [Merch][11]
 
+Events:
+  
+  * [Workshops][29] (dimsumlabs.com)
+
+  * [Meetups][28] (meetup.com)
+  
+  * HackJam
+  
+      - [Event page][30]
+      
+      - [hackjam.hk][31] (via the Wayback Machine)
+
 Labs:
 
   * [Computer Lab][27]
@@ -77,3 +89,7 @@ Backend:
 [25]: Jitsi
 [26]: 3D-Lab
 [27]: Computer-Lab
+[28]: https://www.meetup.com/dimsumlabs/
+[29]: https://www.dimsumlabs.com/category/workshop-2/
+[30]: https://www.dimsumlabs.com/hackjam/
+[31]: https://web.archive.org/web/20110930161033/http://hkhackerspace.pbworks.com/w/page/28645825/HackJam
