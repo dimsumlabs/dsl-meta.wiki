@@ -16,7 +16,9 @@ Documentation:
 Guide to Hacking][1].
 
   * Git repo [hackman][2]
-  
+
+  * Git repo [frontdoor-case][6]
+
   * [Installation on Raspberry Pi][5]
 
 Photos:
@@ -44,3 +46,4 @@ Photos:
 [3]: https://door.dimsumlabs.com
 [4]: http://door.lan
 [5]: https://github.com/dimsumlabs/hackman#installation-on-raspberry-pi
+[6]: https://github.com/dimsumlabs/frontdoor-case
