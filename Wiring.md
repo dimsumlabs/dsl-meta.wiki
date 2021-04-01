@@ -12,7 +12,9 @@ Manually exported layout showing the positions of the boxes:
 Main fuse box
 =============
 
-![Photo of inside of main fuse box](images/main-fuse-box.jpg)
+![Photo of main fuse box](images/main-fuse-box.jpg)
+
+![Photo of inside of main fuse box](images/main-fuse-box-inside.jpg)
 
 
 Corridor fuse box
