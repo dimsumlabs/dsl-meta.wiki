@@ -19,8 +19,29 @@ The printer works fine. Notes:
 
   * Tape is not necessary. You can print directly on the heated glass
     bed.
+    
+    
+Formlabs Form 1
+===============
+
+The printer Preform 2.20. Later versions of Preform are not compatible
+with the printer.
+
+When buying resin, e.g. on Taobao, make sure that it is for SLA, i.e.
+for curing with a UV laser! For example:
+
+  * [3D打印机光敏树脂 SLA树脂 1kg 250g Form1 Form2 Moai 小方耗材][5]
+  
+  * [3D打印SLA光敏树脂UV 材料 form1 1+ form2 moai SLA打印机405nm][6]
+
+Resin for a DLP printer will not work!
+
+In case of print issues, check that the bottom of the resin tank is
+clean and without scratches.
 
 [1]: https://github.com/dimsumlabs/dsl-meta
 [2]: https://www.youtube.com/watch?v=s9ynys-A2jM
 [3]: https://www.tevo.cn/products/3d-printers/tevo-tarantula/
 [4]: https://www.tevousa.com/products/tevo-tarantula-3d-printer-kit-with-2-free-rolls-of-filament
+[5]: https://item.taobao.com/item.htm?id=580412970226
+[6]: https://item.taobao.com/item.htm?id=558659635844
