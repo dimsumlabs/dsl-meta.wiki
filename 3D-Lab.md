@@ -33,6 +33,8 @@ for curing with a UV laser! For example:
   * [3D打印机光敏树脂 SLA树脂 1kg 250g Form1 Form2 Moai 小方耗材][5]
   
   * [3D打印SLA光敏树脂UV 材料 form1 1+ form2 moai SLA打印机405nm][6]
+  
+  * [3d打印机耗材Form2光敏树脂光固化SLA 405nm打印材料][7]
 
 Resin for a DLP printer will not work!
 
@@ -45,3 +47,4 @@ clean and without scratches.
 [4]: https://www.tevousa.com/products/tevo-tarantula-3d-printer-kit-with-2-free-rolls-of-filament
 [5]: https://item.taobao.com/item.htm?id=580412970226
 [6]: https://item.taobao.com/item.htm?id=558659635844
+[7]: https://item.taobao.com/item.htm?id=608607537884
