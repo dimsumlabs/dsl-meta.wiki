@@ -37,6 +37,12 @@ Machines:
       - Mfg Date: 205
       
       - Product ID: 7558M1B
+      
+  * Brother MFCJ6510DW:
+  
+      - Ink cartridges are in a box labeled: *Imaging*
+      
+      - The Ethernet connection is under the hood.
 
 [1]: https://pcsupport.lenovo.com/il/en/products/DESKTOPS-AND-ALL-IN-ONES/THINKCENTRE-EDGE-DESKTOPS/THINKCENTRE-EDGE-71Z/7558/7558M1B/S1EBR97
 [2]: IRC
