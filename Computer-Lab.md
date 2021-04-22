@@ -38,14 +38,15 @@ Machines:
       
       - Product ID: 7558M1B
       
-  * Brother MFCJ6510DW:
+  * Brother [MFCJ6510DW][6]:
   
       - Ink cartridges are in a box labeled: *Imaging*
       
       - The Ethernet connection is under the hood.
-
+      
 [1]: https://pcsupport.lenovo.com/il/en/products/DESKTOPS-AND-ALL-IN-ONES/THINKCENTRE-EDGE-DESKTOPS/THINKCENTRE-EDGE-71Z/7558/7558M1B/S1EBR97
 [2]: IRC
 [3]: ssh://pi@wall.lan
 [4]: https://www.epson.com.cn/Apps/tech_support/GuideDriveContent.aspx?ColumnId=275&ArticleId=4695
 [5]: https://epson.com.cn/products/dot/1057/Epson_LQ_590K/
+[6]: https://www.brother.co.uk/printers/inkjet-printers/mfcj6510dw
