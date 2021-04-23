@@ -45,7 +45,7 @@ See also
   
   * [Material list for Eurolaser laser cutters][3] (laser cutters for
     industrial purpose, may be in factories, so toxic fumes are less
-    of an issue here!)
+    of a concern!)
   
 [1]: https://hci.rwth-aachen.de/lasercutter
 [2]: https://lasergods.com/can-i-cut-vinyl-pvc-in-a-laser/
