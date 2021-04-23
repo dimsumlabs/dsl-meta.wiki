@@ -55,7 +55,8 @@ how to use it!*
 Lasering
 ========
 
- 1. Select a material that can be cut.
+ 1. Select a material from the [list of materials that can be
+    cut][17].
 
  2. Place your material on the bed, and adjust the focus:
 
@@ -307,3 +308,4 @@ See also
 [14]: images/laser-tube-specs.pdf
 [15]: http://efrlaser.com/4-co2-laser-tube/200481/
 [16]: https://lasergods.com/laser-water-coolants-additives/#Clorox_Bleach
+[17]: Laser-Materials
