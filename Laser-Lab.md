@@ -32,7 +32,8 @@ how to use it!*
     ![Photo of frozen water bottles](images/laser-frozen-bottles.jpg)
  
  2. Put the water bottle into the water tank and wait until the
-    temperature drops below 20 ℃.
+    temperature drops below 20 ℃. The temperature is displayed on the
+    top control panel.
  
     ![Photo of water tank](images/laser-water-tank.jpg)
 
@@ -54,7 +55,9 @@ how to use it!*
 Lasering
 ========
 
- 1. Place your material on the bed, and adjust the focus:
+ 1. Select a material that can be cut.
+
+ 2. Place your material on the bed, and adjust the focus:
 
      1. Position the laser head over your material.
      
@@ -71,12 +74,14 @@ Lasering
     *If the beam is still out of focus, then the tilt angle of the red
     laser needs readjustment.*
 
- 2. On the machine adjust laser power via the top control panel. The
-    Power should *not* be over 60–70% due to limitations of these K40
-    type laser cutters. Read about the [top 2 reasons why your laser
-    tube dies][2].
+ 3. On the machine adjust laser power via the top control panel.
+    Excessive power may damage the tube.
+    
+    The power supply is regulated with a control voltage between 0 and
+    5 V. The voltmeter is powered by the voltage it measures, a cheap
+    construction: At low voltages, the display fades.
 
- 3. In K40 Whisperer:
+ 4. In K40 Whisperer:
  
      1. Initialize the laser cutter.
 
@@ -99,7 +104,7 @@ Lasering
 
       * [Hamish’s tests][7]
 
- 4. Double check the water cooling system:
+ 5. Double check the water cooling system:
  
       * The water temperature needs to be between 15 and 20 ℃. Running
         the laser at Hong Kong room temperature can cause [mode
@@ -111,10 +116,10 @@ Lasering
     
     *Without cooling, the laser tube will overheat and get destroyed!*
 
- 5. Do a test cut with the material you are going to use, e.g. cut a
+ 6. Do a test cut with the material you are going to use, e.g. cut a
     small circle.
 
- 6. Start cutting. During cutting, regularly check the water
+ 7. Start cutting. During cutting, regularly check the water
     temperature. Replace the frozen water bottle with a new one, if
     necessary.
 
