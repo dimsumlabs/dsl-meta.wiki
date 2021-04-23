@@ -8,6 +8,8 @@
   * Plywood glued with dark glue (AW100): dense toxic smoke
   
   * Polystyrene: potentially toxic smoke
+  
+  * Materials treated with flame retardant, e.g. PCBs: toxic smoke
 
 Use:
 
@@ -15,7 +17,7 @@ Use:
   
   * Solid wood, with the exception of some toxic tropical woods
   
-  * Plywood glued with light glue (IF20): cur pts like butter
+  * Plywood glued with light glue (IF20): cuts like butter
   
   * MDF
   
