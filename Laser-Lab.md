@@ -32,8 +32,12 @@ how to use it!*
     ![Photo of frozen water bottles](images/laser-frozen-bottles.jpg)
  
  2. Put the water bottle into the water tank and wait until the
-    temperature drops below 20 ℃. The temperature is displayed on the
-    top control panel.
+    temperature drops into the range of 15 to 20 ℃. Don’t go below the
+    [dew point][18]. When the glass window at the end of the tube is
+    foggy, the laser can heat it up, and it cracks. Also too low
+    temperatures can cause thermal stress in the tube.
+    
+    The temperature is displayed on the top control panel.
  
     ![Photo of water tank](images/laser-water-tank.jpg)
 
@@ -309,3 +313,4 @@ See also
 [15]: http://efrlaser.com/4-co2-laser-tube/200481/
 [16]: https://lasergods.com/laser-water-coolants-additives/#Clorox_Bleach
 [17]: Laser-Materials
+[18]: http://www.dpcalc.org/
