@@ -1,8 +1,4 @@
-Channels:
-
-  * [#dimsumlabs (Libera.Chat)][4]
-
-  * [#dimsumlabs (Freenode)][1]
+[#dimsumlabs (Libera.Chat)][4]
 
 Hackme: https://github.com/dimsumlabs/dsl-wall
 
