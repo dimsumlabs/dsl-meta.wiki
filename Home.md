@@ -1,5 +1,9 @@
 [![Photo of the space illuminated by the grow lamp][20]][21]
 
+Events:
+
+  * [Monthly rooftop BBQ][32]
+
 Communication:
 
   * [IRC][13]
@@ -93,3 +97,4 @@ Backend:
 [29]: https://www.dimsumlabs.com/category/workshop-2/
 [30]: https://www.dimsumlabs.com/hackjam/
 [31]: https://web.archive.org/web/20110930161033/http://hkhackerspace.pbworks.com/w/page/28645825/HackJam
+[32]: Monthly-rooftop-BBQ
