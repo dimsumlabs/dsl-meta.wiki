@@ -1,3 +1,8 @@
+# Attendees
+
+* Philip + Cat
+* Nico + 1
+
 # Shopping list
 
 ## Shelter / shade
