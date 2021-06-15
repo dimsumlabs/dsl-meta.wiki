@@ -20,6 +20,7 @@
 * Big pack of plastic cutlery (consumable) (Cat)
 * Big pack of chopsticks (consumable) (Cat)
 * Big pack of paper plates (consumable) (XXX)
+  * Preferably deep plates rather than flat ones
 
 
 
