@@ -2,6 +2,7 @@
 
 * Philip + Cat
 * Nico + 1
+* Antonia + 3
 
 # Shopping list
 
