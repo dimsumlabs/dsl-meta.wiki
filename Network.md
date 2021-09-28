@@ -1,16 +1,60 @@
+# Dim Sum Labs network notes
+
+## DNS zones
+
+- dimsumlabs.com
+  - Registered by Manolis
+  - Hidden master DNS hosted by Philip
+    - Philip and Hamish can push changes
+  - Public DNS by he.net
+    - Pulls from Philip's hidden master
+
+- dimsumlabs.org (unused)
+  - Empty zone.  Forwards to dimsumlabs.com
+  - Same configuration as dimsumlabs.com
+
+- in.dimsumlabs.com
+  - Internal namespace for hosts inside the space
+  - DNS on ns0.in.dimsumlabs.com jail on tofu.in.dimsumlabs.com
+
+## Network configuration
+
+### Infrastructure
+
+tofu.in.dimsumlabs.com is a single board computer from [Kettop](http://kettop.com) running FreeBSD.
+
+Configuration files:
+- `/etc/rc.conf`: system and network configuration
+- `/etc/jail.conf`: jail configuration
+- `/usr/local/etc/dhcpd.conf`: DHCPv4
+- `/usr/local/etc/dhcpd6.conf`: DHCPv6
+- `/usr/local/etc/unbound/unbound.conf`: recursive DNS
+
+Jails:
+
+- ns0.in.dimsumlabs.com: hidden master DNS for internal zones
+- avahi.in.dimsumlabs.com: mDNS relay between service and public networks (for zeroconf printing, etc)
+- unifi.in.dimsumlabs.com: Ubiquiti controller for the Wi-Fi
+- webfront.in.dimsumlabs.com: reverse proxy for web services inside the space (e.g. door)
+
+From `/etc/rc.conf`:
+
 ```
 # Network layout:
 #
 # igb0,igb1 -> lagg0 -> trunk to switch
 #     \_ vlan9 -> PCCW uplink
 #     .
+#     \_ vlan1   -> legacy network      (192.168.100.0/24)
 #     \_ vlan100 -> Service network     (172.31.0.0/24)
 #     \_ vlan102 -> Wired/wlan users    (172.31.2.0/23)
 #     .
 #     \_ vlan115 -> Management network  (172.31.15.0/24)
 #
-# igb3 -> emergency backdoor 192.168.88.1/24
-# gif0 -> IPv6 tunnel to he.net
+# vlan1 -> legacy network
+#          mainly to reach the old hypervisor on 192.168.100.1
+# igb3  -> emergency backdoor 192.168.88.1/24
+# gif0  -> IPv6 tunnel to he.net
 #
 # Notes:
 #  - IPv4: 172.31.0.0/20
