@@ -66,6 +66,8 @@ Backend:
   
   * [Aircon][9]
 
+  * [Network][33]
+
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
 [3]: Robot-Lab
@@ -98,3 +100,4 @@ Backend:
 [30]: https://www.dimsumlabs.com/hackjam/
 [31]: https://web.archive.org/web/20110930161033/http://hkhackerspace.pbworks.com/w/page/28645825/HackJam
 [32]: Monthly-rooftop-BBQ
+[33]: Network
