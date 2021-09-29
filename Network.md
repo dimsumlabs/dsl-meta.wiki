@@ -17,6 +17,10 @@
   - Internal namespace for hosts inside the space
   - DNS on ns0.in.dimsumlabs.com jail on tofu.in.dimsumlabs.com
 
+- certbot.dimsumlabs.com
+  - Dynamic zone for validating LetsEncrypt.org certificates
+  - DNS on ns0.in.dimsumlabs.com jail on tofu.in.dimsumlabs.com
+
 ## Network configuration
 
 ### Infrastructure
@@ -36,6 +40,7 @@ Jails:
 - avahi.in.dimsumlabs.com: mDNS relay between service and public networks (for zeroconf printing, etc)
 - unifi.in.dimsumlabs.com: Ubiquiti controller for the Wi-Fi
 - webfront.in.dimsumlabs.com: reverse proxy for web services inside the space (e.g. door)
+- certbot.in.dimsumlabs.com: acme.sh certbot for issuing/renewing LetsEncrypt.org certificates
 
 From `/etc/rc.conf`:
 
