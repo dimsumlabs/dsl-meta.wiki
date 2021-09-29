@@ -68,3 +68,24 @@ From `/etc/rc.conf`:
 #          2001:470:fbdc:6X::/64   X = 0x0VLANID
 #
 ```
+
+## TLS certificates for internal hosts
+
+We run acme.sh in the certbot jail on tofu.in.dimsumlabs.com.
+
+To issue a LetsEncrypt.org certificate for an internal service (e.g. door):
+
+1. Add `_acme-challenge.door CNAME _acme-challenge.certbot` to the dimsumlabs.com DNS
+2. Issue the certificate, as root on tofu.in.dimsumlabs.com:
+
+```
+# jexec certbot
+# su - acme
+$ acme.sh --issue -k 4096 -d door.dimsumlabs.com --dns dns_nsupdate --challenge-alias certbot.dimsumlabs.com
+$ acme.sh --issue -k ec-256 -d door.dimsumlabs.com --dns dns_nsupdate --challenge-alias certbot.dimsumlabs.com
+$ acme.sh --deploy --deploy-hook dimsumlabs -d door.dimsumlabs.com
+$ acme.sh --deploy --deploy-hook dimsumlabs -d door.dimsumlabs.com --ecc
+```
+
+See the notes in /var/db/acme/README in the certbot jail for more information on the acme.sh bits.
+See the comments in /usr/local/etc/namedb/named.conf in the ns0 jail for more information on the DNS bits.
