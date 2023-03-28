@@ -45,6 +45,10 @@ Machines:
       - The Ethernet connection is under the hood.
       
   * Fujitsu [ScanSnap iX500][7] duplex document scanner
+
+  * Epson [EB-97H][8] classroom projector:
+
+      - [Manual][9]
       
 [1]: https://pcsupport.lenovo.com/il/en/products/DESKTOPS-AND-ALL-IN-ONES/THINKCENTRE-EDGE-DESKTOPS/THINKCENTRE-EDGE-71Z/7558/7558M1B/S1EBR97
 [2]: IRC
@@ -53,3 +57,5 @@ Machines:
 [5]: https://epson.com.cn/products/dot/1057/Epson_LQ_590K/
 [6]: https://www.brother.co.uk/printers/inkjet-printers/mfcj6510dw
 [7]: https://www.fujitsu.com/hk/products/computing/peripheral/scanners/scansnap/ix500/
+[8]: https://www.epson.com.hk/Support/Projectors/Classroom/EB-97H/s/SPT_V11H688060
+[9]: https://www.manualslib.com/products/Epson-Eb-97h-3868583.html
