@@ -58,4 +58,4 @@ Machines:
 [6]: https://www.brother.co.uk/printers/inkjet-printers/mfcj6510dw
 [7]: https://www.fujitsu.com/hk/products/computing/peripheral/scanners/scansnap/ix500/
 [8]: https://www.epson.com.hk/Support/Projectors/Classroom/EB-97H/s/SPT_V11H688060
-[9]: https://www.manualslib.com/products/Epson-Eb-97h-3868583.html
+[9]: https://download.epson.com.sg/manuals/EB-S27_S29_X27_X29_X30_97H_98H_W29_945H_965H_950WH_955WH%20UsersGuide.pdf
