@@ -15,6 +15,8 @@ Communication:
   * [Code of conduct][23]
   
   * [Merch][11]
+  
+  * [Hello][34] (big screen)
 
 Events:
   
@@ -35,23 +37,23 @@ Labs:
   * [3D Lab][26]
 
   * [Food Lab][24]
-  
+
   * [Chem Lab][18]
 
   * [Pink Grow Lab][1] (tendrils factory)
 
   * [Electro Lab][2] (soldering and more)
-  
+
   * [Robot Lab][3]
-  
+
   * [Laser Lab][8]
-  
+
   * [Dosimetry][4] (nuclear lab)
 
   * [Microscopy][17]
-  
+
   * [CNC mill][15]
-  
+
   * [Loo][10] (toilet)
 
 Backend:
@@ -59,11 +61,11 @@ Backend:
   * [WiFi Lights][22] (ceiling)
 
   * [Floor plan][12]
-  
+
   * [Wiring][16]
-  
+
   * [Door][5]
-  
+
   * [Aircon][9]
 
   * [Network][33]
@@ -101,3 +103,4 @@ Backend:
 [31]: https://web.archive.org/web/20110930161033/http://hkhackerspace.pbworks.com/w/page/28645825/HackJam
 [32]: Monthly-rooftop-BBQ
 [33]: Network
+[34]: Hello
