@@ -1,4 +1,4 @@
-[#dimsumlabs (Libera.Chat)][4]
+[#dimsumlabs (Libera.Chat)][4] ([Telegram bridge][5])
 
 Hackme: https://github.com/dimsumlabs/dsl-wall
 
@@ -18,3 +18,4 @@ feklee created a backup of the SD card on 10 February 2021.
 [2]: ssh://pi@wall.in.dimsumlabs.com
 [3]: https://github.com/dimsumlabs/dsl-wall
 [4]: irc://irc.libera.chat/#dimsumlabs
+[5]: https://t.me/dimsumlabs
