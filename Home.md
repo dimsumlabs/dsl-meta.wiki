@@ -18,7 +18,7 @@ Communication:
 
 Events:
   
-  * [Workshops][29] (dimsumlabs.com)
+  * [Blog][29] (dimsumlabs.com)
 
   * [Meetups][28] (meetup.com)
   
