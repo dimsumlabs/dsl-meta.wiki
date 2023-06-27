@@ -1,4 +1,4 @@
-[#dimsumlabs (Libera.Chat)][4] ([Telegram bridge][5])
+Channel: [#dimsumlabs][4] on Libera.Chat ([Telegram bridge][5])
 
 Hackme: https://github.com/dimsumlabs/dsl-wall
 
