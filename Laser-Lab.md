@@ -55,6 +55,10 @@ how to use it!*
     ![K40 Whisperer
     icon](https://upload.wikimedia.org/wikipedia/commons/8/89/Gnome-edit-cut.svg)
 
+    Settings:
+
+    ![Screenshot of K40 Whisperer settings](images/K40-Whisperer.png)
+
 
 Lasering
 ========
