@@ -182,14 +182,19 @@ This is a cheap machine!  Here are some workarounds:
     tests beforehand with simple test graphics)
 
  2. *Focusing is unreliable:* The red laser easily becomes misaligned.
-    It is actually easier to focus either by doing test cuts, or by
-    setting the distance of the top metal plate holding the assembly
-    to approximately 60 mm above material.
+
+    Workaround: It is actually easier to focus either by doing test
+    cuts, or by setting the distance of the top metal plate holding
+    the assembly to approximately 60 mm above material.
 
     ![Focus distance](images/laser-focus-distance.jpg)
 
- 3. *The bed is skewed:* Cut out some waste material first with a few
-    straight lines, and then align your design against it.
+ 3. *The bed is skewed:* If you believe the edges of the laser bed are
+    straight or even have rectangles, you’re wrong.
+
+    Workaround: Laser cut some waste material first with a few
+    straight lines, and then align your design against it. For that
+    purpose, you may use our [alignment frame][19].
 
 
 Maintenance of optics
@@ -344,3 +349,4 @@ See also
 [16]: https://lasergods.com/laser-water-coolants-additives/#Clorox_Bleach
 [17]: Laser-Materials
 [18]: http://www.dpcalc.org/
+[19]: https://github.com/dimsumlabs/lasercutter/tree/master/alignment_frame
