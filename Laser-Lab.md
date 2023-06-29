@@ -166,6 +166,30 @@ In case something goes wrong
   * The job may be cancelled or paused in K40 Whisperer.
 
 
+Issues & Workarounds
+====================
+
+This is a cheap machine!  Here are some workarounds:
+
+ 1. *No repeatability:* If you cut the same thing twice, there may be
+    an offset of a few millimeters, even if:
+
+      * material was not moved inside the machine, and
+
+      * the design was not moved in K40 Whisperer.
+
+    Workaround: Cut and engrave everything in one go. (after careful
+    tests beforehand with simple test graphics)
+
+ 2. *Focusing is unreliable:* The red laser easily becomes misaligned.
+    It is actually easier to focus either by doing test cuts, or by
+    setting the distance of the top metal plate holding the assembly
+    to approximately 60 mm above material.
+
+ 3. *The bed is skewed:* Cut out some waste material first with a few
+    straight lines, and then align your design against it.
+
+
 Maintenance of optics
 =====================
 
