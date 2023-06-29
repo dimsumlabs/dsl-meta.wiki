@@ -186,6 +186,8 @@ This is a cheap machine!  Here are some workarounds:
     setting the distance of the top metal plate holding the assembly
     to approximately 60 mm above material.
 
+    ![Focus distance](images/laser-focus-distance.jpg)
+
  3. *The bed is skewed:* Cut out some waste material first with a few
     straight lines, and then align your design against it.
 
