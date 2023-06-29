@@ -189,7 +189,14 @@ This is a cheap machine!  Here are some workarounds:
 
     ![Focus distance](images/laser-focus-distance.jpg)
 
- 3. *The bed is skewed:* If you believe the edges of the laser bed are
+ 3. *The red dot is not were the laser cuts:* The small red laser
+    easily loses alignment. It is not from the cutting laser. It is a
+    separate small laser, really just a laser pointer.
+
+    Workaround: Check where the laser cuts by pressing the test button
+    on the control panel.
+
+ 4. *The bed is skewed:* If you believe the edges of the laser bed are
     straight or even have rectangles, you’re wrong.
 
     Workaround: Laser cut some waste material first with a few
