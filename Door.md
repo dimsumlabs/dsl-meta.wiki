@@ -6,7 +6,7 @@ Pairing a bank card appears to be more reliable.
 
 SSH access:
 
-    ssh -J space.dimsumlabs.com pi@door.in.dimsumlabs.com
+    ssh -J $YOUR_USERNAME@space.dimsumlabs.com pi@door.in.dimsumlabs.com
 
 Documentation:
 
