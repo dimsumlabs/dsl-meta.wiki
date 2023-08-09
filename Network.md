@@ -21,6 +21,12 @@
   - Dynamic zone for validating LetsEncrypt.org certificates
   - DNS on ns0.in.dimsumlabs.com jail on tofu.in.dimsumlabs.com
 
+## Tunnel
+
+Go via space.dimsumlabs.com, e.g.:
+
+    ssh -J $YOUR_USERNAME@space.dimsumlabs.com pi@door.in.dimsumlabs.com
+
 ## Network configuration
 
 ### Infrastructure
