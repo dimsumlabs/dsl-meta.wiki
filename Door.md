@@ -4,7 +4,9 @@ Via the interface, it is possible to pair an RFID card for opening the
 door. Note that the reader has issues reading Octopus cards reliably.
 Pairing a bank card appears to be more reliable.
 
-SSH access: `pi@door.in.dimsumlabs.com`
+SSH access:
+
+    ssh -J space.dimsumlabs.com pi@door.in.dimsumlabs.com
 
 Documentation:
 
