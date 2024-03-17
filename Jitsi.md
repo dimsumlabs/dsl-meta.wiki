@@ -1,3 +1,6 @@
+As of 17 March 2024, the system has been turned into a Windows gaming
+machine.  The Jitsi install is no more.
+
 Channel: [DimSumLabs][1] (meet.jit.si)
 
 ![Setup with dsl-meet](images/meet.jpg)
