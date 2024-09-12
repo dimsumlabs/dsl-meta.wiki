@@ -69,19 +69,11 @@ Lasering
  2. Place your material on the bed, and adjust the focus:
 
      1. Position the laser head over your material.
-     
-     2. Close the lid, and press the *test* button once to create a
-        small burnt dot on your material.
-        
-        ![Photo of laser out of focus](images/laser-out-of-focus.jpg)
-   
-     3. With the *up* and *down* switch move the bed so the red laser
-        dot is on top of the burnt dot.
-        
-        ![Photo of laser in focus](images/laser-in-focus.jpg)
 
-    *If the beam is still out of focus, then the tilt angle of the red
-    laser needs readjustment.*
+     2. Set the distance of the top metal plate holding the assembly
+        to approximately 60 mm above material.
+
+        ![Focus distance](images/laser-focus-distance.jpg)
 
  3. On the machine adjust laser power via the top control panel.
     Excessive power may damage the tube.
@@ -181,22 +173,20 @@ This is a cheap machine!  Here are some workarounds:
     Workaround: Cut and engrave everything in one go. (after careful
     tests beforehand with simple test graphics)
 
- 2. *Focusing is unreliable:* The red laser easily becomes misaligned.
-
-    Workaround: It is actually easier to focus either by doing test
-    cuts, or by setting the distance of the top metal plate holding
-    the assembly to approximately 60 mm above material.
-
-    ![Focus distance](images/laser-focus-distance.jpg)
-
- 3. *The red dot is not were the laser cuts:* The small red laser
+ 2. *The red dot is not were the laser cuts:* The small red laser
     easily loses alignment. It is not from the cutting laser. It is a
     separate small laser, really just a laser pointer.
 
     Workaround: Check where the laser cuts by pressing the test button
     on the control panel.
 
- 4. *The bed is skewed:* If you believe the edges of the laser bed are
+    ![Maligned](images/laser-malaligned.jpg)
+
+    Tilt the red laser until it is aligned:
+
+    ![Photo of laser in focus](images/laser-aligned.jpg)
+
+ 3. *The bed is skewed:* If you believe the edges of the laser bed are
     straight or even have rectangles, you’re wrong.
 
     Workaround: Laser cut some waste material first with a few
