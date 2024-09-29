@@ -1,5 +1,16 @@
 ![Photo of 3D printers](images/3D-lab.jpg)
 
+
+Ender CR-6 SE
+=============
+
+![Photo of the Ender CR-6 SE](images/Ender-CR-6-SE.jpg)
+
+![Product label](images/Ender-CR-6-SE-label.jpg)
+
+Product page: [CR-6 SE][8]
+
+
 Tevo Tarantula
 ==============
 
@@ -52,3 +63,4 @@ clean and without scratches.
 [5]: https://item.taobao.com/item.htm?id=580412970226
 [6]: https://item.taobao.com/item.htm?id=558659635844
 [7]: https://item.taobao.com/item.htm?id=608607537884
+[8]: https://www.creality.com/products/cr-6-se-3d-printer
