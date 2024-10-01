@@ -8,6 +8,8 @@ Ender CR-6 SE
 
 ![Product label](images/Ender-CR-6-SE-label.jpg)
 
+Board version: Creality 3D V4.5.2
+
 Product page: [CR-6 SE][8]
 
 
