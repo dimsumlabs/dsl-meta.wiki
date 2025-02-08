@@ -7,16 +7,16 @@ Someone should take a protocol.
 
   * 5pm, the meeting starts:
 
-      + Introduction round:
+     1. Introduction round:
 
           - Philip gives intro to state of the space.
 
           - Every member gets a few minutes to share thoughts.
 
-      + Question: Should we make a final decision today or make
+     2. Question: Should we make a final decision today or make
         another meeting for that in a month? (less stressful)
 
-      + Discussion
+     3. Discussion
 
 
 Discussion points
