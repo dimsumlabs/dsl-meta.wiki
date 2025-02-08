@@ -1,13 +1,17 @@
 Schedule
 ========
 
-  * One hour early: Sunset drinks, as proposed by Iulian
+  * 4pm, sunset drinks, as proposed by Iulian
 
-  * 5pm: The meeting starts.
+  * 5pm, the meeting starts:
 
-    There will be an introduction round. Philip talks about the state of the space. Afterwards, every member gets some minutes to explain their thoughts.
+      + Introduction round:
 
-    Someone should take a protocol.
+          - Philip gives intro to state of the space.
+
+          - Every member gets a few minutes to share thoughts.
+
+Someone should take a protocol.
 
 
 Discussion points
