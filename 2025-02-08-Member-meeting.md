@@ -45,7 +45,13 @@ Thoughts ahead
 
     Key takeaways:
 
-      + Yearly election of the board.
+      + Meetings frequency: ≥ 2/y
+
+      + Yearly election of:
+
+          - Board
+
+          - Two auditors
 
       + Board is comprised of: director, secretary, treasurer, plus optionally additional members
 
