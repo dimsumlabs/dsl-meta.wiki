@@ -1,6 +1,8 @@
 Schedule
 ========
 
+Someone should take a protocol.
+
   * 4pm, sunset drinks, as proposed by Iulian
 
   * 5pm, the meeting starts:
@@ -11,7 +13,10 @@ Schedule
 
           - Every member gets a few minutes to share thoughts.
 
-Someone should take a protocol.
+      + Question: Should we make a final decision today or make
+        another meeting for that in a month? (less stressful)
+
+      + Discussion
 
 
 Discussion points
