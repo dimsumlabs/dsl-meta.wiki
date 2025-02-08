@@ -33,7 +33,9 @@ Current state
 
       + Secretary: Nico
 
-  * Monthly expenses: ~14k HKD
+  * Rent for space: 14,000 HKD
+
+  * Bills: ~2,000 HKD
 
 
 Thoughts ahead
