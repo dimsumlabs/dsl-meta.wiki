@@ -24,9 +24,14 @@ Discussion points
 
   * Financial status
 
+  * Should we set up a statute?
+
   * How to share tasks to offload work from Philip
 
-  * Bank account
+  * Bank account:
+
+      + Audit requirement: Aren’t we exempt from that as a small
+        company?
 
   * Sustainability and growth
 
@@ -52,7 +57,9 @@ Current state
 Thoughts ahead
 ==============
 
-  * If we want to make a charter, a minimalistic example is the one by the update computer club in Uppsala: [Update's bylaws][1] (Swedish)
+  * If we want to make a statute, a minimalistic example is the one by
+    the update computer club in Uppsala: [Update's bylaws][1]
+    (Swedish)
 
     Key takeaways:
 
@@ -66,7 +73,8 @@ Thoughts ahead
 
       + Board is comprised of: director, secretary, treasurer, plus optionally additional members
 
-      + If there is a change to the charter, that requires another meeting one month later. (to think about it)
+      + If there is a change to the statute, that requires another
+        meeting one month later. (to think about it)
 
   * [SZDIY][2] has a lean setup with the founder taking care of administrative work and members putting in money. They rent a small space for 3k RMB in an incubator by HKUST. For the weekly meeting, generally with talks, they can use the meeting room.
 
