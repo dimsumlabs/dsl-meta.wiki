@@ -37,6 +37,8 @@ Current state
 
   * Bills: ~2,000 HKD / m
 
+  * Member fees 2025-01 (copied from [image][3] on screen): 16,851 HKD
+
 
 Thoughts ahead
 ==============
@@ -61,3 +63,4 @@ Thoughts ahead
 
 [1]: https://www.dfupdate.se/en/stadgar/
 [2]: https://szdiy.org/
+[3]: https://dimsumlabs.github.io/dsl-accounts/
