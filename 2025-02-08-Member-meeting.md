@@ -33,9 +33,9 @@ Current state
 
       + Secretary: Nico
 
-  * Rent for space: 14,000 HKD
+  * Rent for space: 14,000 HKD / m
 
-  * Bills: ~2,000 HKD
+  * Bills: ~2,000 HKD / m
 
 
 Thoughts ahead
