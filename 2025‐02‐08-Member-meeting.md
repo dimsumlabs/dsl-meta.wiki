@@ -1,3 +1,27 @@
+Schedule
+========
+
+  * One hour early: Sunset drinks, as proposed by Iulian
+
+  * 5pm: The meeting starts.
+
+    There will be an introduction round. Philip talks about the state of the space. Afterwards, every member gets some minutes to explain their thoughts.
+
+    Someone should take a protocol.
+
+
+Discussion points
+=================
+
+  * Financial status
+
+  * How to share tasks to offload work from Philip
+
+  * Bank account
+
+  * Sustainability and growth
+
+
 Thoughts ahead
 ==============
 
