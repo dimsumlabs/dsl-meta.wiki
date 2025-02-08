@@ -22,6 +22,20 @@ Discussion points
   * Sustainability and growth
 
 
+Current state
+=============
+
+  * Company that rents the office space for Dim Sum Labs:
+
+      + Name: CODE AND MAKE LIMITED
+
+      + Directors: Philip, Neil
+
+      + Secretary: Nico
+
+  * Monthly expenses: ~14k HKD
+
+
 Thoughts ahead
 ==============
 
