@@ -1,3 +1,7 @@
+For meeting minutes, see Iulian’s [post][4] to the members mailing
+list.
+
+
 Schedule
 ========
 
@@ -85,3 +89,4 @@ Thoughts ahead
 [1]: https://www.dfupdate.se/en/stadgar/
 [2]: https://szdiy.org/
 [3]: https://dimsumlabs.github.io/dsl-accounts/
+[4]: https://lists.dimsumlabs.com/mailman/private/members/2025-February/000500.html
