@@ -5,6 +5,8 @@ Follow-up
 
   * Iulian assembled a list of [tasks][5].
 
+  * Proposal on more structured [self organization][6].
+
 
 Schedule
 ========
@@ -95,3 +97,4 @@ Thoughts ahead
 [3]: https://dimsumlabs.github.io/dsl-accounts/
 [4]: https://lists.dimsumlabs.com/mailman/private/members/2025-February/000500.html
 [5]: https://lists.dimsumlabs.com/mailman/private/members/attachments/20250208/e4300c87/attachment.png
+[6]: https://github.com/dimsumlabs/dsl-meta/wiki/Self-organization
