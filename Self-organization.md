@@ -19,8 +19,9 @@ Guidelines
       - Provides an on- and off-ramp for members who want to increase
         or decrease their engagement.
 
-  * The board is comprised of: director, secretary, treasurer, plus
-    optionally additional members
+  * The board is comprised of at least two directors and one
+    secretary. One of the directors takes the role as treasurer, or
+    the role may be shared.
 
 
 Current organization
