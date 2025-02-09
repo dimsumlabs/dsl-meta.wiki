@@ -11,6 +11,13 @@ Guidelines
       - Second Saturday after Mid-Autumn Festival
 
   * Election of the board happens yearly at the autumn meeting.
+    Rationale:
+
+      - Approval: Creates a consensus of who is in charge of what.
+        (currently things are fuzzy)
+
+      - Provides an on- and off-ramp for members who want to increase
+        or decrease their engagement.
 
   * The board is comprised of: director, secretary, treasurer, plus
     optionally additional members
