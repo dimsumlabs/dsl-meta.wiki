@@ -1,5 +1,9 @@
-For meeting minutes, see Iulian’s [post][4] to the members mailing
-list.
+Follow-up
+=========
+
+  * Minutes, see Iulian’s [post][4] to the members mailing list.
+
+  * Iulian assembled a list of [tasks][5].
 
 
 Schedule
@@ -90,3 +94,4 @@ Thoughts ahead
 [2]: https://szdiy.org/
 [3]: https://dimsumlabs.github.io/dsl-accounts/
 [4]: https://lists.dimsumlabs.com/mailman/private/members/2025-February/000500.html
+[5]: https://lists.dimsumlabs.com/mailman/private/members/attachments/20250208/e4300c87/attachment.png
