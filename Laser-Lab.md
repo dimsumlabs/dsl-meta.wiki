@@ -26,7 +26,7 @@ Usage
 
 Video tutorial by Iulian:
 
-<iframe src="https://drive.google.com/file/d/10-DblljMONKrYaJfg8Sn0qRDu0c73Fhg/preview" width="640" height="480" allow="autoplay"></iframe>
+[![Video tutorial](images/laser-video.jpg)][20]
 
 *Do not use the machine without an introduction by someone who knows
 how to use it!*
@@ -355,3 +355,4 @@ See also
 [17]: Laser-Materials
 [18]: http://www.dpcalc.org/
 [19]: https://github.com/dimsumlabs/lasercutter/tree/master/alignment_frame
+[20]: https://drive.google.com/file/d/10-DblljMONKrYaJfg8Sn0qRDu0c73Fhg/preview
