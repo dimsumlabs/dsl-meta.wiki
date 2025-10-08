@@ -54,13 +54,13 @@ It's fully enclosed and has an air purifier on the side, so could work with ABS 
 
 * Volume: 300 X × 300 Y × 400 Z
 * Extrusion: bowden, 0.5mm bronze
-* Recommended materials: PLA, PETG
-* Not recommended: ABS (for now), flex
+* Recommended materials: PLA
+* Not recommended: ABS (pending ventilation), PETG (retraction limited by hotend, see notes), flex
 
 Instructions: TBD
 
 Misc notes:
-* Make sure slicer doesn't output long (over 3mm) retractions, as the stock hotend has internal crevices. Also if the hotend jams, this might be the reason.
+* Make sure slicer doesn't output long (over 2mm) retractions, as the stock hotend has internal crevices. Also if the extrusion jams, this is probably where the filament got stuck.
 * The extruder is very finicky to load through. May want to replace this (and also the hotend...)
 * Some settings like E-steps require you to plug in the black USB cable to a computer.
 
