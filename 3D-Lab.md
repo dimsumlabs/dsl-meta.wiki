@@ -38,11 +38,11 @@ Manufacturer page: https://www.flashforge.com.hk/store/p8/creator-pro-2.html
 
 Currently our recommended machine for beginners. It is sturdy, accurate, and can do fancy things like 2-color, 2-material or breakaway supports due to the dual extruder design. However, the bundled software is fairly basic and the build volume is a bit small.
 
-Volume: 200 X × 148 Y × 150 Z
-Extrusion: direct drive with gap, 0.4mm bronze (left), 0.4mm bronze (right)
-Recommended materials: PLA
-Possible materials: PLA+PVA, PETG, HIPS, ASA (we don't have yet)
-Not recommended: ABS (for now), flex (stock extruder is _not_ fully direct drive, despite appearances)
+* Volume: 200 X × 148 Y × 150 Z
+* Extrusion: direct drive with gap, 0.4mm bronze (left), 0.4mm bronze (right)
+* Recommended materials: PLA
+* Possible materials: PLA+PVA, PETG, HIPS, ASA (we don't have yet)
+* Not recommended: ABS (for now), flex (stock extruder is _not_ fully direct drive, despite appearances)
 
 Instructions: TBD
 
@@ -52,10 +52,10 @@ Our large format printer. Basically usable now but could use more calibration.
 
 It's fully enclosed and has an air purifier on the side, so could work with ABS once we have room ventilation.
 
-Volume: 300 X × 300 Y × 400 Z
-Extrusion: bowden, 0.5mm bronze
-Recommended materials: PLA, PETG
-Not recommended: ABS (for now), flex
+* Volume: 300 X × 300 Y × 400 Z
+* Extrusion: bowden, 0.5mm bronze
+* Recommended materials: PLA, PETG
+* Not recommended: ABS (for now), flex
 
 Instructions: TBD
 
@@ -68,8 +68,8 @@ Misc notes:
 
 Direct drive with “Red Lizard” (believe it's a Volcano style) nozzle. Currently not quite usable: needs X/Y axis jitter fixed, and potentially other fixes.
 
-Volume: 220 X × 220 Y x 200 Z (double check this)
-Extrusion: direct drive, 0.4mm bronze
+* Volume: 220 X × 220 Y x 200 Z (double check this)
+* Extrusion: direct drive, 0.4mm bronze
 
 Instructions: TBD
 
