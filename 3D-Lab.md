@@ -38,13 +38,13 @@ Manufacturer page: https://www.flashforge.com.hk/store/p8/creator-pro-2.html
 
 Currently our recommended machine for beginners. It is sturdy, accurate, and can do fancy things like 2-color, 2-material or breakaway supports due to the dual extruder design. However, the bundled software is fairly basic and the build volume is a bit small.
 
+We have a [tutorial][2]!
+
 * Volume: 200 X × 148 Y × 150 Z
 * Extrusion: direct drive with gap, 0.4mm bronze (left), 0.4mm bronze (right)
 * Recommended materials: PLA
 * Possible materials: PLA+PVA, PETG, HIPS, ASA (we don't have yet)
 * Not recommended: ABS (for now), flex (stock extruder is _not_ fully direct drive, despite appearances)
-
-Instructions: TBD
 
 # Creality Ender-6
 
@@ -97,6 +97,7 @@ firmware: [Creality CR6 SE Community Firmware UPGRADE : CR6 SE
 Firmware Update][10] (YouTube)
 
 [1]: https://github.com/dimsumlabs/dsl-meta
+[2]: 3D-Lab/FF-Creator-Pro-2-tutorial
 [8]: https://www.creality.com/products/cr-6-se-3d-printer
 [9]: https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1
 [10]: https://www.youtube.com/watch?v=RDW6fUSHJQY
