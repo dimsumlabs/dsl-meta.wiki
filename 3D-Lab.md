@@ -97,7 +97,7 @@ firmware: [Creality CR6 SE Community Firmware UPGRADE : CR6 SE
 Firmware Update][10] (YouTube)
 
 [1]: https://github.com/dimsumlabs/dsl-meta
-[2]: 3D-Lab/FF-Creator-Pro-2-tutorial
+[2]: 3D-Lab-FF-Creator-Pro-2-tutorial
 [8]: https://www.creality.com/products/cr-6-se-3d-printer
 [9]: https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1
 [10]: https://www.youtube.com/watch?v=RDW6fUSHJQY
