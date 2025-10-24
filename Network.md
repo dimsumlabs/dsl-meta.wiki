@@ -1,15 +1,18 @@
 # Dim Sum Labs network notes
 
+This page reflects reality as of late October 2025.
+
 ## DNS zones
 
 - dimsumlabs.com
-  - Registered by Manolis
-  - Hidden master DNS hosted by Philip
+  - Registered by Philip
+  - Hidden master DNS hosted by Philip (As of September 2025)
     - Philip and Hamish can push changes
   - Public DNS by he.net
     - Pulls from Philip's hidden master
 
 - dimsumlabs.org (unused)
+  - Registered by Philip (as of September 2025)
   - Empty zone.  Forwards to dimsumlabs.com
   - Same configuration as dimsumlabs.com
 
@@ -29,51 +32,43 @@ Go via space.dimsumlabs.com, e.g.:
 
 ## Network configuration
 
+```
+# Notes:
+#  - IPv4: 172.31.0.0/20
+#          172.31.X.0              X = VLAN ID - 100
+#  - IPv6: 2001:470:fbdc::/48
+#          2001:470:fbdc:6X::      X = 0x0VLANID
+#
+```
+
+IPv4 from PCCW (dynamic)  
+IPv6 from HE.NET (static via tunnel)
+
+VLAN 100 "service" for furniture: 172.31.0.0/24 & 2001:470:fbdc:6064::/64  
+VLAN 102 "public" for WiFi: 172.31.2.0/23 & 2001:470:fbdc:6066::/64  
+VLAN 112 "pilates-body" for neighbour's WiFi: 172.31.12.0/23 & 2001:470:fbdc:6070::/64  
+VLAN 115 "netmgmt" for network management: 172.31.15.0/24 & 2001:470:fbdc:6073::/64  
+
+(The network number encodes the VLAN number.)
+
 ### Infrastructure
+
+pfSense.in.dimsumlabs.com is a pfSense 2100 appliance running pfSense+.
+
+Configure using the web interface listening on 172.31.0.1.  Philip and Nigel have access.
 
 tofu.in.dimsumlabs.com is a single board computer from [Kettop](http://kettop.com) running FreeBSD.
 
 Configuration files:
 - `/etc/rc.conf`: system and network configuration
 - `/etc/jail.conf`: jail configuration
-- `/usr/local/etc/dhcpd.conf`: DHCPv4
-- `/usr/local/etc/dhcpd6.conf`: DHCPv6
-- `/usr/local/etc/unbound/unbound.conf`: recursive DNS
 
 Jails:
 
 - ns0.in.dimsumlabs.com: hidden master DNS for internal zones
-- avahi.in.dimsumlabs.com: mDNS relay between service and public networks (for zeroconf printing, etc)
 - unifi.in.dimsumlabs.com: Ubiquiti controller for the Wi-Fi
 - webfront.in.dimsumlabs.com: reverse proxy for web services inside the space (e.g. door)
 - certbot.in.dimsumlabs.com: acme.sh certbot for issuing/renewing LetsEncrypt.org certificates
-
-From `/etc/rc.conf`:
-
-```
-# Network layout:
-#
-# igb0,igb1 -> lagg0 -> trunk to switch
-#     \_ vlan9 -> PCCW uplink
-#     .
-#     \_ vlan1   -> legacy network      (192.168.100.0/24)
-#     \_ vlan100 -> Service network     (172.31.0.0/24)
-#     \_ vlan102 -> Wired/wlan users    (172.31.2.0/23)
-#     .
-#     \_ vlan115 -> Management network  (172.31.15.0/24)
-#
-# vlan1 -> legacy network
-#          mainly to reach the old hypervisor on 192.168.100.1
-# igb3  -> emergency backdoor 192.168.88.1/24
-# gif0  -> IPv6 tunnel to he.net
-#
-# Notes:
-#  - IPv4: 172.31.0.0/20
-#          172.31.X.0/24           X = VLAN ID - 100
-#  - IPv6: 2001:470:fbdc::/48
-#          2001:470:fbdc:6X::/64   X = 0x0VLANID
-#
-```
 
 ## TLS certificates for internal hosts
 
