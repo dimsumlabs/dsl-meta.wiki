@@ -1,18 +1,18 @@
 # Dim Sum Labs network notes
 
-This page reflects reality as of late October 2025.
+This page reflects reality as of early June 2026.
 
 ## DNS zones
 
 - dimsumlabs.com
   - Registered by Philip
-  - Hidden master DNS hosted by Philip (As of September 2025)
+  - Hidden master DNS hosted by Philip
     - Philip and Hamish can push changes
   - Public DNS by he.net
     - Pulls from Philip's hidden master
 
 - dimsumlabs.org (unused)
-  - Registered by Philip (as of September 2025)
+  - Registered by Philip
   - Empty zone.  Forwards to dimsumlabs.com
   - Same configuration as dimsumlabs.com
 
@@ -23,6 +23,10 @@ This page reflects reality as of late October 2025.
 - certbot.dimsumlabs.com
   - Dynamic zone for validating LetsEncrypt.org certificates
   - DNS on ns0.in.dimsumlabs.com jail on tofu.in.dimsumlabs.com
+
+- space.dimsumlabs.com
+  - Dynamic DNS zone on he.net
+  - pfSense keeps that zone updated (Services -> Dynamic DNS)
 
 ## Tunnel
 
@@ -55,7 +59,7 @@ VLAN 115 "netmgmt" for network management: 172.31.15.0/24 & 2001:470:fbdc:6073::
 
 pfSense.in.dimsumlabs.com is a pfSense 2100 appliance running pfSense+.
 
-Configure using the web interface listening on 172.31.0.1.  Philip and Nigel have access.
+Configure using the web interface listening on 172.31.0.1.  Philip, Nigel and Jay have access.
 
 tofu.in.dimsumlabs.com is a single board computer from [Kettop](http://kettop.com) running FreeBSD.
 
