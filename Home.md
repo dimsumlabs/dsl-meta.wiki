@@ -70,6 +70,8 @@ Backend:
 
   * [Network][33]
 
+  * [Syncthing][35]
+
 [1]: Pink-Grow-Lab
 [2]: Electro-Lab
 [3]: Robot-Lab
@@ -104,3 +106,4 @@ Backend:
 [32]: Monthly-rooftop-BBQ
 [33]: Network
 [34]: Hello
+[35]: Syncthing
