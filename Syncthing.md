@@ -10,3 +10,8 @@ Addresses: quic://space.dimsumlabs.com:22000,tcp://space.dimsumlabs.com:22000
 
 As of 2026-06-11 there are two directories: `dsl-scans` and `code-and-make`.
 
+# Technical details
+
+There is a syncthing.in.dimsumlabs.com jail listening on loopback interface (127.0.1.44).  pfSense (see [Network](Network)) forwards port 22000 TCP/UDP to space.dimsumlabs.com.  There's a second port forward (see `/etc/pf.conf` on space.dimsumlabs.com) pointing at the jail.  (Double NAT.)
+
+The archive is contained within the jail.  It's not a separate filesystem.
